@@ -1,14 +1,97 @@
+
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Beyond the White Coat</title>
 <meta name="description" content="A student-led healthcare publication exploring professional journeys, student perspectives, and research through conversations with healthcare professionals.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+
 <style>
 :root{--ink:#242520;--paper:#f4f1e9;--cream:#e8e3d8;--gold:#a88d52;--muted:#686960;--line:#c9c4b8;--serif:'Playfair Display',Georgia,serif;--display:'Cormorant Garamond',Georgia,serif;--sans:'DM Sans',Arial,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans)}a{color:inherit;text-decoration:none}button,input{font:inherit}.header{height:74px;position:sticky;top:0;z-index:10;background:rgba(244,241,233,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 6vw}.brand{display:flex;align-items:center;gap:12px}.seal{height:38px;width:38px;border:1px solid #57584f;border-radius:50%;display:grid;place-items:center;font:15px var(--serif)}.brandname{font:italic 24px var(--display)}nav{display:flex;gap:34px;align-items:center}nav button{background:none;border:0;padding:9px 0;cursor:pointer;font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:var(--ink);position:relative}nav button:after{content:"";position:absolute;bottom:2px;left:0;width:0;height:1px;background:var(--gold);transition:.25s}nav button:hover:after,nav button.active:after{width:100%}.mobile{display:none;background:none;border:0;font-size:23px}.page{display:none}.page.active{display:block}.hero{min-height:560px;background:linear-gradient(90deg,rgba(20,24,24,.52),rgba(20,24,24,.22)),url('https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=2200&q=85') center 42%/cover;display:grid;place-items:center;text-align:center;color:#fff;padding:60px 20px}.hero-inner{max-width:950px}.eyebrow,.kicker{font-size:10px;letter-spacing:2.6px;text-transform:uppercase;font-weight:700}.hero h1{font:600 clamp(58px,9vw,116px)/.88 var(--display);font-style:italic;margin:23px 0}.rule{width:68px;height:1px;background:#d8c18a;margin:26px auto}.hero .tag{font:italic 21px var(--serif);margin:0 0 14px}.hero .sub{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;max-width:630px;margin:auto;line-height:1.9}.outline{display:inline-block;border:1px solid currentColor;padding:13px 21px;margin-top:30px;font-size:10px;letter-spacing:1.7px;text-transform:uppercase;transition:.2s}.outline:hover{background:#fff;color:var(--ink)}.section{padding:88px 8vw}.inner{max-width:1180px;margin:auto}.quotegrid{display:grid;grid-template-columns:1.55fr .8fr;gap:65px;align-items:center}.kicker{color:var(--gold)}.quote{font:500 clamp(29px,3.4vw,45px)/1.24 var(--serif);margin:17px 0 25px}.goldline{font-size:11px;line-height:1.9;letter-spacing:1.15px;text-transform:uppercase;color:#917537;font-weight:700}.photo{width:100%;height:275px;object-fit:cover;filter:saturate(.65)}.founder{background:var(--cream)}.foundergrid{display:grid;grid-template-columns:.7fr 1.3fr;gap:65px;align-items:center}.founderphoto{width:100%;height:410px;object-fit:cover;filter:grayscale(1)}h2{font:500 clamp(34px,4vw,52px)/1.12 var(--serif);margin:12px 0 22px}.copy{font-size:14px;line-height:1.95;color:#595b54;max-width:720px}.scriptlink{display:inline-flex;gap:18px;align-items:center;font:italic 24px var(--display);margin-top:18px}.scriptlink:before{content:"";width:75px;height:1px;background:var(--gold)}.feature{background:#fbfaf6}.headrow{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:35px}.smalllink{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;border-bottom:1px solid var(--gold);padding-bottom:7px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:var(--paper);border:1px solid #ddd8ce;transition:.25s;display:flex;flex-direction:column}.card:hover{transform:translateY(-4px);box-shadow:0 12px 25px #24252012}.card img{width:100%;height:220px;object-fit:cover;filter:saturate(.72)}.card-placeholder{height:250px;background:var(--cream);border-bottom:1px solid #ddd8ce;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--gold);text-align:center}.card-placeholder .number{font:italic 54px/1 var(--display)}.card-placeholder .label{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}.cardbody{padding:22px;display:flex;flex-direction:column;align-items:flex-start;flex:1}.meta{font-size:9px;letter-spacing:1.6px;text-transform:uppercase;color:var(--gold);font-weight:700}.card h3{font:500 25px/1.2 var(--serif);margin:10px 0}.card p{font-size:13px;line-height:1.75;color:var(--muted);margin:0 0 18px}.card button{margin-top:auto;border:0;border-bottom:1px solid var(--gold);background:none;padding:7px 0;cursor:pointer;font:italic 20px var(--display)}.manifesto{background:#292c28;color:#f4f1e9;text-align:center;padding:85px 8vw}.manifesto .kicker{color:#c4aa70}.manifesto blockquote{font:500 clamp(27px,4vw,46px)/1.25 var(--serif);max-width:900px;margin:20px auto}.intro{background:var(--cream);text-align:center;padding:80px 8vw 58px}.intro h1{font:600 clamp(56px,8vw,92px)/1 var(--display);font-style:italic;margin:15px 0}.intro p{max-width:650px;margin:auto;color:var(--muted);font-size:14px;line-height:1.8}.tools{max-width:1300px;margin:auto;padding:35px 8vw 10px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{background:transparent;border:1px solid var(--line);padding:9px 13px;font-size:9px;text-transform:uppercase;letter-spacing:1.2px;cursor:pointer}.filter.active,.filter:hover{background:var(--ink);color:white;border-color:var(--ink)}.search{padding:11px 14px;border:1px solid var(--line);background:transparent;min-width:220px;font-size:12px}.listing{max-width:1440px;margin:auto;padding:28px 8vw 90px}.listing .cards{gap:25px}.listing .card img{height:250px}.status{font-size:8px;letter-spacing:1.4px;text-transform:uppercase;border:1px solid var(--line);padding:5px 8px;color:var(--muted);margin-bottom:12px}.empty{display:none;text-align:center;padding:50px;font:italic 26px var(--display);color:var(--muted)}.footer{background:#1f221f;color:#e9e5dc;padding:32px 6vw;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:9px;letter-spacing:1.4px;text-transform:uppercase}.footer .brandname{font-size:22px;text-transform:none;letter-spacing:0}.modal{position:fixed;inset:0;background:#111c;display:none;align-items:center;justify-content:center;padding:20px;z-index:30}.modal.open{display:flex}.modalbox{background:var(--paper);max-width:650px;width:100%;padding:42px;position:relative}.close{position:absolute;right:15px;top:10px;border:0;background:none;font-size:26px;cursor:pointer}.modalbox h2{font-size:36px}.modalbox p{font-size:14px;line-height:1.9;color:var(--muted)}.notice{background:var(--cream);padding:15px;font-size:11px;line-height:1.7;color:var(--muted)}.bottomnote{text-align:center;padding:30px 8vw;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans)}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+.header{height:74px;position:sticky;top:0;z-index:10;background:rgba(244,241,233,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 6vw}
+.brand{display:flex;align-items:center;gap:12px}
+.seal{height:38px;width:38px;border:1px solid #57584f;border-radius:50%;display:grid;place-items:center;font:15px var(--serif)}
+.brandname{font:italic 24px var(--display)}
+nav{display:flex;gap:34px;align-items:center}
+nav button{background:none;border:0;padding:9px 0;cursor:pointer;font-size:10px;letter-spacing:1.8px;text-transform:uppercase;color:var(--ink);position:relative}
+nav button:after{content:"";position:absolute;bottom:2px;left:0;width:0;height:1px;background:var(--gold);transition:.25s}
+nav button:hover:after,nav button.active:after{width:100%}
+.mobile{display:none;background:none;border:0;font-size:23px}
+.page{display:none}
+.page.active{display:block}
+.hero{min-height:560px;background:linear-gradient(90deg,rgba(20,24,24,.52),rgba(20,24,24,.22)),url('https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=2200&q=85') center 42%/cover;display:grid;place-items:center;text-align:center;color:#fff;padding:60px 20px}
+.hero-inner{max-width:950px}
+.eyebrow,.kicker{font-size:10px;letter-spacing:2.6px;text-transform:uppercase;font-weight:700}
+.hero h1{font:600 clamp(58px,9vw,116px)/.88 var(--display);font-style:italic;margin:23px 0}
+.rule{width:68px;height:1px;background:#d8c18a;margin:26px auto}
+.hero .tag{font:italic 21px var(--serif);margin:0 0 14px}
+.hero .sub{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;max-width:630px;margin:auto;line-height:1.9}
+.outline{display:inline-block;border:1px solid currentColor;padding:13px 21px;margin-top:30px;font-size:10px;letter-spacing:1.7px;text-transform:uppercase;transition:.2s}
+.outline:hover{background:#fff;color:var(--ink)}
+.section{padding:88px 8vw}
+.inner{max-width:1180px;margin:auto}
+.quotegrid{display:grid;grid-template-columns:1.55fr .8fr;gap:65px;align-items:center}
+.kicker{color:var(--gold)}
+.quote{font:500 clamp(29px,3.4vw,45px)/1.24 var(--serif);margin:17px 0 25px}
+.goldline{font-size:11px;line-height:1.9;letter-spacing:1.15px;text-transform:uppercase;color:#917537;font-weight:700}
+.photo{width:100%;height:275px;object-fit:cover;filter:saturate(.65)}
+.founder{background:var(--cream)}
+.foundergrid{display:grid;grid-template-columns:.7fr 1.3fr;gap:65px;align-items:center}
+.founderphoto{width:100%;height:410px;object-fit:cover;filter:grayscale(1)}
+h2{font:500 clamp(34px,4vw,52px)/1.12 var(--serif);margin:12px 0 22px}
+.copy{font-size:14px;line-height:1.95;color:#595b54;max-width:720px}
+.scriptlink{display:inline-flex;gap:18px;align-items:center;font:italic 24px var(--display);margin-top:18px}
+.scriptlink:before{content:"";width:75px;height:1px;background:var(--gold)}
+.feature{background:#fbfaf6}
+.headrow{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:35px}
+.smalllink{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;border-bottom:1px solid var(--gold);padding-bottom:7px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--paper);border:1px solid #ddd8ce;transition:.25s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 25px #24252012}
+.card img{width:100%;height:220px;object-fit:cover;filter:saturate(.72)}
+.card-placeholder{height:250px;background:var(--cream);border-bottom:1px solid #ddd8ce;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:var(--gold);text-align:center}
+.card-placeholder .number{font:italic 54px/1 var(--display)}
+.card-placeholder .label{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.cardbody{padding:22px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.meta{font-size:9px;letter-spacing:1.6px;text-transform:uppercase;color:var(--gold);font-weight:700}
+.card h3{font:500 25px/1.2 var(--serif);margin:10px 0}
+.card p{font-size:13px;line-height:1.75;color:var(--muted);margin:0 0 18px}
+.card button{margin-top:auto;border:0;border-bottom:1px solid var(--gold);background:none;padding:7px 0;cursor:pointer;font:italic 20px var(--display)}
+.manifesto{background:#292c28;color:#f4f1e9;text-align:center;padding:85px 8vw}
+.manifesto .kicker{color:#c4aa70}
+.manifesto blockquote{font:500 clamp(27px,4vw,46px)/1.25 var(--serif);max-width:900px;margin:20px auto}
+.intro{background:var(--cream);text-align:center;padding:80px 8vw 58px}
+.intro h1{font:600 clamp(56px,8vw,92px)/1 var(--display);font-style:italic;margin:15px 0}
+.intro p{max-width:650px;margin:auto;color:var(--muted);font-size:14px;line-height:1.8}
+.tools{max-width:1300px;margin:auto;padding:35px 8vw 10px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter{background:transparent;border:1px solid var(--line);padding:9px 13px;font-size:9px;text-transform:uppercase;letter-spacing:1.2px;cursor:pointer}
+.filter.active,.filter:hover{background:var(--ink);color:white;border-color:var(--ink)}
+.search{padding:11px 14px;border:1px solid var(--line);background:transparent;min-width:220px;font-size:12px}
+.listing{max-width:1440px;margin:auto;padding:28px 8vw 90px}
+.listing .cards{gap:25px}
+.listing .card img{height:250px}
+.status{font-size:8px;letter-spacing:1.4px;text-transform:uppercase;border:1px solid var(--line);padding:5px 8px;color:var(--muted);margin-bottom:12px}
+.empty{display:none;text-align:center;padding:50px;font:italic 26px var(--display);color:var(--muted)}
+.footer{background:#1f221f;color:#e9e5dc;padding:32px 6vw;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:9px;letter-spacing:1.4px;text-transform:uppercase}
+.footer .brandname{font-size:22px;text-transform:none;letter-spacing:0}
+.modal{position:fixed;inset:0;background:#111c;display:none;align-items:center;justify-content:center;padding:20px;z-index:30}
+.modal.open{display:flex}
+.modalbox{background:var(--paper);max-width:650px;width:100%;padding:42px;position:relative}
+.close{position:absolute;right:15px;top:10px;border:0;background:none;font-size:26px;cursor:pointer}
+.modalbox h2{font-size:36px}
+.modalbox p{font-size:14px;line-height:1.9;color:var(--muted)}
+.notice{background:var(--cream);padding:15px;font-size:11px;line-height:1.7;color:var(--muted)}
+.bottomnote{text-align:center;padding:30px 8vw;border-top:1px solid var(--line);font-size:11px;color:var(--muted)}
 .research-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:24px}
 .research-card{background:#fbfaf6;border:1px solid #ddd8ce;padding:30px}
 .research-card h2{font-size:29px}
@@ -20,10 +103,34 @@
 .phase strong{display:block;font:500 20px var(--serif);margin:9px 0}
 .phase p{font-size:12px;line-height:1.7;color:var(--muted);margin:0}
 .disclaimer{margin-top:22px;background:#eeeadf;border-left:2px solid var(--gold);padding:17px 20px;font-size:11px;line-height:1.8;color:var(--muted)}
-@media(max-width:800px){.research-grid{grid-template-columns:1fr}.phase-list{grid-template-columns:1fr}}
-@media(max-width:800px){.header{height:66px;padding:0 5vw}.brandname{font-size:21px}.mobile{display:block}nav{display:none;position:absolute;top:66px;left:0;right:0;padding:20px 6vw;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:15px}nav.open{display:flex}.hero{min-height:500px}.section{padding:65px 7vw}.quotegrid,.foundergrid{grid-template-columns:1fr;gap:30px}.photo{height:220px}.founderphoto{height:320px;max-width:360px}.cards{grid-template-columns:1fr 1fr}.headrow{align-items:flex-start;flex-direction:column}.footer{flex-direction:column;text-align:center}}
-@media(max-width:540px){.cards{grid-template-columns:1fr}.hero h1{font-size:59px}.section{padding:55px 6vw}.listing .card img{height:220px}.search{width:100%}.tools{padding-left:6vw;padding-right:6vw}.modalbox{padding:32px 23px}}
-/* RN interview feature */
+@media(max-width:800px){
+.research-grid{grid-template-columns:1fr}
+.phase-list{grid-template-columns:1fr}
+.header{height:66px;padding:0 5vw}
+.brandname{font-size:21px}
+.mobile{display:block}
+nav{display:none;position:absolute;top:66px;left:0;right:0;padding:20px 6vw;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:15px}
+nav.open{display:flex}
+.hero{min-height:500px}
+.section{padding:65px 7vw}
+.quotegrid,.foundergrid{grid-template-columns:1fr;gap:30px}
+.photo{height:220px}
+.founderphoto{height:320px;max-width:360px}
+.cards{grid-template-columns:1fr 1fr}
+.headrow{align-items:flex-start;flex-direction:column}
+.footer{flex-direction:column;text-align:center}
+}
+@media(max-width:540px){
+.cards{grid-template-columns:1fr}
+.hero h1{font-size:59px}
+.section{padding:55px 6vw}
+.listing .card img{height:220px}
+.search{width:100%}
+.tools{padding-left:6vw;padding-right:6vw}
+.modalbox{padding:32px 23px}
+}
+
+/* RN interview article */
 .article-page{background:#f8f6f0}
 .article-wrap{max-width:930px;margin:0 auto;padding:76px 7vw 100px}
 .article-topline{display:flex;justify-content:space-between;gap:18px;align-items:center;margin-bottom:26px;flex-wrap:wrap}
@@ -35,6 +142,7 @@
 .article-audio h2{font-size:25px;margin:8px 0 12px}
 .article-audio p{font-size:12px;color:var(--muted);line-height:1.7}
 .article-audio audio{width:100%;margin-top:10px}
+.article-audio a{color:#806b3f;text-decoration:underline}
 .article-figure{margin:35px 0 42px}
 .article-figure img{display:block;width:100%;max-height:520px;object-fit:cover;filter:saturate(.78)}
 .article-figure figcaption{font-size:11px;line-height:1.7;color:var(--muted);margin-top:10px}
@@ -44,144 +152,459 @@
 .article-body h2{font:500 clamp(29px,4vw,39px)/1.15 var(--serif);color:var(--ink);margin:55px 0 18px}
 .article-body p{margin:0 0 20px}
 .article-end{margin-top:55px;padding-top:25px;border-top:1px solid var(--line);font-size:11px;line-height:1.8;color:var(--muted)}
-@media(max-width:600px){.article-wrap{padding:55px 6vw 75px}.article-audio{padding:18px}.article-body{font-size:14px}.portrait-placeholder{min-height:240px}}
-</style></head>
+@media(max-width:600px){
+.article-wrap{padding:55px 6vw 75px}
+.article-audio{padding:18px}
+.article-body{font-size:14px}
+.portrait-placeholder{min-height:240px}
+}
+</style>
+</head>
+
 <body>
-<header class="header"><a href="#home" class="brand"><span class="seal">BWC</span><span class="brandname">beyond the white coat</span></a><button class="mobile" id="menuBtn" aria-label="Open menu">☰</button><nav id="nav"><button class="active" data-page="home">Home</button><button data-page="interviews">Interviews</button><button data-page="research">Research</button></nav></header>
+<header class="header">
+<a href="#home" class="brand"><span class="seal">BWC</span><span class="brandname">beyond the white coat</span></a>
+<button class="mobile" id="menuBtn" aria-label="Open menu">☰</button>
+<nav id="nav">
+<button class="active" data-page="home">Home</button>
+<button data-page="interviews">Interviews</button>
+<button data-page="research">Research</button>
+</nav>
+</header>
+
 <main>
+
 <section class="page active" id="home">
-<div class="hero"><div class="hero-inner"><div class="eyebrow">An independent medical interview journal</div><h1>Beyond the<br>White Coat</h1><div class="rule"></div><p class="tag">Behind every breakthrough is a human story.</p><p class="sub">Exploring medicine through the voices of healthcare professionals and researchers.</p><a class="outline" href="#interviews" data-goto="interviews">Explore the interviews&nbsp; ↗</a></div></div>
-<section class="section"><div class="inner quotegrid"><div><div class="kicker">A thought that guides us</div><blockquote class="quote">“The future of medicine begins with curiosity, grows through knowledge, and advances through those who dare to ask questions.”</blockquote><div class="goldline">Connecting with healthcare professionals to explore their journeys, share their knowledge, and highlight the curiosity, research, and innovation driving the future of medicine.</div></div><img class="photo" src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1000&q=85" alt="Healthcare professional in a clinical environment"></div></section><section class="section founder"><div class="inner foundergrid"><img class="founderphoto" src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=900&q=85" alt="A healthcare professional at work"><div><div class="kicker">A note from the founder</div><h2>Curiosity is where every journey begins.</h2><p class="copy">Hi! I'm Aiza Sarfaraz, the founder of Beyond the White Coat. As a student passionate about medicine, neuroscience, and scientific research, I created this platform to explore the diverse perspectives and experiences within healthcare.</p><p class="copy">Through my previous hospital volunteering experience and current co-op placement at Michael Garron Hospital, I've developed a deeper appreciation for the dedication and collaboration behind patient care. I'm excited to connect with healthcare professionals, learn from their journeys, and share their stories to inspire students and aspiring healthcare professionals.</p><a class="scriptlink" href="#interviews" data-goto="interviews">Meet the professionals</a></div></div></section>
-<section class="section feature"><div class="inner"><div class="headrow"><div><div class="kicker">Different roles. Shared purpose.</div><h2>Perspectives in healthcare</h2></div><a href="#interviews" class="smalllink" data-goto="interviews">View all interviews ↗</a></div><div class="cards">
-<article class="card"><img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=900&q=80" alt="Neuroscience"><div class="cardbody"><div class="meta">01 / Brain & nervous system</div><h3>Neurology</h3><p>Exploring neuroscience, brain health, and the research shaping our understanding of the nervous system.</p><button data-open="Dr. Gillian Einstein — Neurology">Explore perspective ↗</button></div></article>
-<article class="card"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=80" alt="Nursing"><div class="cardbody"><div class="meta">02 / Patient care</div><h3>Registered Nursing</h3><p>A closer look at patient care, clinical teamwork, and simulation-based education.</p><button data-open="Ahmed Ullah Sayed — Registered Nurse">Explore perspective ↗</button></div></article>
-<article class="card"><img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=80" alt="Medical laboratory"><div class="cardbody"><div class="meta">03 / Discovery & diagnostics</div><h3>Oncology</h3><p>Exploring cancer care, treatment, research, and the people supporting patients through it.</p><button data-open="Oncologist">Explore perspective ↗</button></div></article>
-</div></div></section>
-<section class="manifesto"><div class="kicker">Beyond the title. Beyond the uniform.</div><blockquote>Every healthcare professional has a story worth sharing. Every conversation is an opportunity to learn.</blockquote><a class="outline" href="#interviews" data-goto="interviews">Read the interviews ↗</a></section>
+<div class="hero">
+<div class="hero-inner">
+<div class="eyebrow">An independent medical interview journal</div>
+<h1>Beyond the<br>White Coat</h1>
+<div class="rule"></div>
+<p class="tag">Behind every breakthrough is a human story.</p>
+<p class="sub">Exploring medicine through the voices of healthcare professionals and researchers.</p>
+<a class="outline" href="#interviews" data-goto="interviews">Explore the interviews&nbsp; ↗</a>
+</div>
+</div>
+
+<section class="section">
+<div class="inner quotegrid">
+<div>
+<div class="kicker">A thought that guides us</div>
+<blockquote class="quote">“The future of medicine begins with curiosity, grows through knowledge, and advances through those who dare to ask questions.”</blockquote>
+<div class="goldline">Connecting with healthcare professionals to explore their journeys, share their knowledge, and highlight the curiosity, research, and innovation driving the future of medicine.</div>
+</div>
+<img class="photo" src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1000&q=85" alt="Healthcare professional in a clinical environment">
+</div>
 </section>
+
+<section class="section founder">
+<div class="inner foundergrid">
+<img class="founderphoto" src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=900&q=85" alt="A healthcare professional at work">
+<div>
+<div class="kicker">About the publication</div>
+<h2>Curiosity is where every journey begins.</h2>
+<p class="copy">Beyond the White Coat is a student-led healthcare publication exploring the people, experiences, and ideas that shape medicine. Through conversations with healthcare professionals and researchers, the platform aims to make different healthcare journeys and perspectives accessible to students.</p>
+<p class="copy">From clinical care and simulation education to neuroscience and scientific research, each conversation offers an opportunity to learn about the work that takes place both within and beyond the clinical environment.</p>
+<a class="scriptlink" href="#interviews" data-goto="interviews">Meet the professionals</a>
+</div>
+</div>
+</section>
+
+<section class="section feature">
+<div class="inner">
+<div class="headrow">
+<div><div class="kicker">Different roles. Shared purpose.</div><h2>Perspectives in healthcare</h2></div>
+<a href="#interviews" class="smalllink" data-goto="interviews">View all interviews ↗</a>
+</div>
+<div class="cards">
+
+<article class="card">
+<img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=900&q=80" alt="Neuroscience">
+<div class="cardbody"><div class="meta">01 / Brain & nervous system</div><h3>Neurology</h3><p>Exploring neuroscience, brain health, and the research shaping our understanding of the nervous system.</p><button data-open="Dr. Gillian Einstein — Neurology">Explore perspective ↗</button></div>
+</article>
+
+<article class="card">
+<img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=80" alt="Nursing">
+<div class="cardbody"><div class="meta">02 / Patient care</div><h3>Registered Nursing</h3><p>A closer look at patient care, clinical teamwork, and simulation-based education.</p><button data-open="Ahmed Ullah Sayed — Registered Nurse">Explore perspective ↗</button></div>
+</article>
+
+<article class="card">
+<img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=80" alt="Medical laboratory">
+<div class="cardbody"><div class="meta">03 / Discovery & diagnostics</div><h3>Oncology</h3><p>Exploring cancer care, treatment, research, and the people supporting patients through it.</p><button data-open="Oncologist">Explore perspective ↗</button></div>
+</article>
+
+</div>
+</div>
+</section>
+
+<section class="manifesto">
+<div class="kicker">Beyond the title. Beyond the uniform.</div>
+<blockquote>Every healthcare professional has a story worth sharing. Every conversation is an opportunity to learn.</blockquote>
+<a class="outline" href="#interviews" data-goto="interviews">Read the interviews ↗</a>
+</section>
+</section>
+
 <section class="page" id="interviews">
-<div class="intro"><div class="kicker">The people behind the profession</div><h1>The Interviews</h1><p>Every role in healthcare offers a different perspective. Explore conversations about career journeys, patient care, scientific discovery, and the future of medicine.</p></div>
-<div class="tools"><div class="filters"><button class="filter active" data-filter="all">All perspectives</button><button class="filter" data-filter="brain">Neurology</button><button class="filter" data-filter="behavior">Behavioral psychology</button><button class="filter" data-filter="care">Patient care</button><button class="filter" data-filter="science">Medical science</button><button class="filter" data-filter="oncology">Oncology</button></div><input class="search" id="search" type="search" placeholder="Search perspectives…" aria-label="Search perspectives"></div>
-<div class="listing"><div class="cards" id="interviewCards">
-<article class="card" data-category="brain"><img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=900&q=80" alt="Brain and neuroscience"><div class="cardbody"><div class="meta">01 / Neurology</div><h3>Dr. Gillian Einstein</h3><p>Professor of Psychology and neuroscientist at the University of Toronto, exploring questions related to brain health and neuroscience.</p><span class="status">Interview planned</span><button data-open="Dr. Gillian Einstein — Neurology" data-bio="Dr. Gillian Einstein is a Professor of Psychology and neuroscientist at the University of Toronto. Her work explores brain health and neuroscience, bringing an interdisciplinary perspective to questions about the brain and human experience.">View perspective ↗</button></div></article>
-<article class="card" data-category="care"><img src="https://www.tehn.ca/sites/default/files/styles/inline_image/public/images/2023-09/4.jpg?itok=5NQm2RAy" alt="Healthcare learners practising in the Rands Family Simulation Centre at Michael Garron Hospital"><div class="cardbody"><div class="meta">02 / Patient care & education</div><h3>Ahmed Ullah Sayed</h3><p>Registered nurse and Manager of the Rands Family Simulation Centre at Michael Garron Hospital, sharing his journey into simulation education.</p><span class="status">Interview published</span><button data-goto="ahmed-feature">Read feature ↗</button></div></article>
-<article class="card" data-category="behavior"><img src="https://images.unsplash.com/photo-1551847677-dc82d764e1eb?auto=format&fit=crop&w=900&q=80" alt="Behavioral psychology and human behavior"><div class="cardbody"><div class="meta">03 / Behavioral psychology</div><h3>Dr. John R. Schafer</h3><p>Psychologist and retired FBI Special Agent known for his work on human behavior and interpersonal communication.</p><span class="status">Interview planned</span><button data-open="Dr. John R. Schafer — Behavioral Psychology" data-bio="Dr. John R. Schafer is a psychologist and retired FBI Special Agent who served as a behavioral analyst. He is an author and educator whose work explores human behavior, rapport-building, persuasion, and communication.">View perspective ↗</button></div></article>
-<article class="card" data-category="science"><img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=80" alt="Medical laboratory research"><div class="cardbody"><div class="meta">04 / Diagnostics</div><h3>Medical Laboratory Technologist</h3><p>The precision, technology, and scientific work that support diagnosis and medical decisions.</p><span class="status">Interview coming soon</span><button data-open="Medical Laboratory Technologist" data-bio="Medical Laboratory Technologists play an essential role in healthcare by analyzing patient samples and producing laboratory results that help clinicians investigate, diagnose, and monitor health conditions.">View perspective ↗</button></div></article>
-<article class="card" data-category="care"><img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=900&q=80" alt="Respiratory therapist"><div class="cardbody"><div class="meta">05 / Respiratory care</div><h3>Respiratory Therapist</h3><p>Supporting patients with breathing and cardiopulmonary needs across a range of care settings.</p><span class="status">Interview coming soon</span><button data-open="Respiratory Therapist" data-bio="Respiratory Therapists are healthcare professionals who assess and support patients with breathing and cardiopulmonary conditions. Their work can involve respiratory treatments, monitoring, and collaboration with interprofessional care teams.">View perspective ↗</button></div></article>
-<article class="card" data-category="oncology"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80" alt="Oncology and cancer care"><div class="cardbody"><div class="meta">06 / Cancer care</div><h3>Oncologist</h3><p>Exploring cancer treatment, research, multidisciplinary care, and support for patients and families.</p><span class="status">Interview coming soon</span><button data-open="Oncologist" data-bio="Oncologists are physicians who specialize in diagnosing and treating cancer. Their work may involve developing treatment plans, coordinating with multidisciplinary teams, keeping up with research, and supporting patients throughout care.">View perspective ↗</button></div></article>
-<article class="card" data-category="science"><div class="card-placeholder" aria-hidden="true"><span class="number">07</span><span class="label">Sleep medicine · Psychiatry</span></div><div class="cardbody"><div class="meta">07 / Sleep medicine & psychiatry</div><h3>Dr. Michael Mak</h3><p>Sleep medicine specialist and staff psychiatrist at the Centre for Addiction and Mental Health (CAMH), and Associate Professor in the University of Toronto’s Department of Psychiatry.</p><span class="status">Interview agreed · Scheduling</span><button data-open="Dr. Michael Mak — Sleep Medicine & Psychiatry" data-bio="Dr. Michael Mak is a sleep medicine specialist and staff psychiatrist at the Centre for Addiction and Mental Health (CAMH), and an Associate Professor in the University of Toronto’s Department of Psychiatry. His academic interests include the management of insomnia, sleep disorders in psychiatric patients, medical education, and simulation as a teaching approach in psychiatry. He has agreed to participate in a Beyond the White Coat interview; scheduling is being arranged.">View perspective ↗</button></div></article>
-</div><div class="empty" id="empty">No perspectives match your search. Try another term.</div></div>
+<div class="intro">
+<div class="kicker">The people behind the profession</div>
+<h1>The Interviews</h1>
+<p>Every role in healthcare offers a different perspective. Explore conversations about career journeys, patient care, scientific discovery, and the future of medicine.</p>
+</div>
+
+<div class="tools">
+<div class="filters">
+<button class="filter active" data-filter="all">All perspectives</button>
+<button class="filter" data-filter="brain">Neurology</button>
+<button class="filter" data-filter="behavior">Behavioral psychology</button>
+<button class="filter" data-filter="care">Patient care</button>
+<button class="filter" data-filter="science">Medical science</button>
+<button class="filter" data-filter="oncology">Oncology</button>
+</div>
+<input class="search" id="search" type="search" placeholder="Search perspectives…" aria-label="Search perspectives">
+</div>
+
+<div class="listing">
+<div class="cards" id="interviewCards">
+
+<article class="card" data-category="brain">
+<img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=900&q=80" alt="Brain and neuroscience">
+<div class="cardbody"><div class="meta">01 / Neurology</div><h3>Dr. Gillian Einstein</h3><p>Professor of Psychology and neuroscientist at the University of Toronto, exploring questions related to brain health and neuroscience.</p><span class="status">Interview planned</span><button data-open="Dr. Gillian Einstein — Neurology" data-bio="Dr. Gillian Einstein is a Professor of Psychology and neuroscientist at the University of Toronto. Her work explores brain health and neuroscience, bringing an interdisciplinary perspective to questions about the brain and human experience.">View perspective ↗</button></div>
+</article>
+
+<article class="card" data-category="care">
+<img src="https://www.tehn.ca/sites/default/files/styles/inline_image/public/images/2023-09/4.jpg?itok=5NQm2RAy" alt="Healthcare learners practising in the Rands Family Simulation Centre at Michael Garron Hospital">
+<div class="cardbody"><div class="meta">02 / Patient care & education</div><h3>Ahmed Ullah Sayed</h3><p>Registered nurse and Manager of the Rands Family Simulation Centre at Michael Garron Hospital, sharing his journey into simulation education.</p><span class="status">Interview published</span><button data-goto="ahmed-feature">Read feature ↗</button></div>
+</article>
+
+<article class="card" data-category="behavior">
+<img src="https://images.unsplash.com/photo-1551847677-dc82d764e1eb?auto=format&fit=crop&w=900&q=80" alt="Behavioral psychology and human behavior">
+<div class="cardbody"><div class="meta">03 / Behavioral psychology</div><h3>Dr. John R. Schafer</h3><p>Psychologist and retired FBI Special Agent known for his work on human behavior and interpersonal communication.</p><span class="status">Interview planned</span><button data-open="Dr. John R. Schafer — Behavioral Psychology" data-bio="Dr. John R. Schafer is a psychologist and retired FBI Special Agent who served as a behavioral analyst. He is an author and educator whose work explores human behavior, rapport-building, persuasion, and communication.">View perspective ↗</button></div>
+</article>
+
+<article class="card" data-category="science">
+<img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=80" alt="Medical laboratory research">
+<div class="cardbody"><div class="meta">04 / Diagnostics</div><h3>Medical Laboratory Technologist</h3><p>The precision, technology, and scientific work that support diagnosis and medical decisions.</p><span class="status">Interview coming soon</span><button data-open="Medical Laboratory Technologist" data-bio="Medical Laboratory Technologists play an essential role in healthcare by analyzing patient samples and producing laboratory results that help clinicians investigate, diagnose, and monitor health conditions.">View perspective ↗</button></div>
+</article>
+
+<article class="card" data-category="care">
+<img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=900&q=80" alt="Respiratory therapist">
+<div class="cardbody"><div class="meta">05 / Respiratory care</div><h3>Respiratory Therapist</h3><p>Supporting patients with breathing and cardiopulmonary needs across a range of care settings.</p><span class="status">Interview coming soon</span><button data-open="Respiratory Therapist" data-bio="Respiratory Therapists are healthcare professionals who assess and support patients with breathing and cardiopulmonary conditions. Their work can involve respiratory treatments, monitoring, and collaboration with interprofessional care teams.">View perspective ↗</button></div>
+</article>
+
+<article class="card" data-category="oncology">
+<img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80" alt="Oncology and cancer care">
+<div class="cardbody"><div class="meta">06 / Cancer care</div><h3>Oncologist</h3><p>Exploring cancer treatment, research, multidisciplinary care, and support for patients and families.</p><span class="status">Interview coming soon</span><button data-open="Oncologist" data-bio="Oncologists are physicians who specialize in diagnosing and treating cancer. Their work may involve developing treatment plans, coordinating with multidisciplinary teams, keeping up with research, and supporting patients throughout care.">View perspective ↗</button></div>
+</article>
+
+<article class="card" data-category="science">
+<div class="card-placeholder" aria-hidden="true"><span class="number">07</span><span class="label">Sleep medicine · Psychiatry</span></div>
+<div class="cardbody"><div class="meta">07 / Sleep medicine & psychiatry</div><h3>Dr. Michael Mak</h3><p>Sleep medicine specialist and staff psychiatrist at the Centre for Addiction and Mental Health (CAMH), and Associate Professor in the University of Toronto’s Department of Psychiatry.</p><span class="status">Interview agreed · Scheduling</span><button data-open="Dr. Michael Mak — Sleep Medicine & Psychiatry" data-bio="Dr. Michael Mak is a sleep medicine specialist and staff psychiatrist at the Centre for Addiction and Mental Health (CAMH), and an Associate Professor in the University of Toronto’s Department of Psychiatry. His academic interests include the management of insomnia, sleep disorders in psychiatric patients, medical education, and simulation as a teaching approach in psychiatry. He has agreed to participate in a Beyond the White Coat interview; scheduling is being arranged.">View perspective ↗</button></div>
+</article>
+
+</div>
+<div class="empty" id="empty">No perspectives match your search. Try another term.</div>
+</div>
 <div class="bottomnote">New conversations will be added as interviews are completed.</div>
-</section><section class="page article-page" id="ahmed-feature">
- <div class="article-wrap">
-  <div class="article-topline"><span class="kicker">Beyond the White Coat / Interview 02</span><button class="back-link" data-goto="interviews">← Back to interviews</button></div>
-  <div class="kicker">Patient care · Simulation education</div>
-  <h1 class="article-title">From the Bedside to the Simulation Lab: A Registered Nurse's Journey into Healthcare Education</h1>
-  <p class="article-deck">Exploring how clinical experience, mentorship, and simulation-based learning are shaping the next generation of healthcare professionals.</p>
-  <div class="article-byline">By Aiza Sarfaraz</div>
+</section>
 
-  <figure class="article-figure">
-   <div class="portrait-placeholder">Ahmed Ullah Sayed's approved portrait will appear here.</div>
-   <figcaption>Ahmed Ullah Sayed shares his journey from clinical nursing into healthcare education and the growing role of simulation in preparing future healthcare professionals. <a href="https://www.tehn.ca/about-us/newsroom/iammgh-meet-ahmed-ullah-sayed" target="_blank" rel="noopener">Read his Michael Garron Hospital profile.</a></figcaption>
-  </figure>
+<section class="page article-page" id="ahmed-feature">
+<div class="article-wrap">
 
-  <section class="article-audio" aria-label="Interview recording">
-   <div class="kicker">Listen to the conversation</div>
-   <h2>Full interview recording</h2>
-   <p>Listen to the conversation with Ahmed Ullah Sayed about his nursing journey, simulation education, and advice for students interested in healthcare.</p>
-   <audio controls preload="metadata">
-    <source src="assets/ahmed-ullah-sayed-interview.mp3" type="audio/mpeg">
-    Your browser does not support the audio player. You can <a href="assets/ahmed-ullah-sayed-interview.mp3">open the MP3 recording</a> instead.
-   </audio>
-  </section>
+<div class="article-topline">
+<span class="kicker">Beyond the White Coat / Interview 02</span>
+<button class="back-link" data-goto="interviews">← Back to interviews</button>
+</div>
 
-  <div class="article-body">
-   <p>When we think about healthcare, we often picture doctors, nurses, and other professionals providing direct care to patients. However, behind every healthcare professional is years of education, clinical experience, and preparation. Some of that preparation happens in an environment that patients may never see: the simulation lab.</p>
-   <p>As a co-op student in the Simulation Centre at Michael Garron Hospital, I've had the opportunity to experience a different side of healthcare. My time there has made me increasingly interested in how simulation-based education prepares healthcare professionals for real clinical environments.</p>
-   <p>To explore this further, I spoke with Ahmed Ullah Sayed, a registered nurse whose career has grown into healthcare education and simulation. Our conversation offered a closer look at his professional journey, what inspires him to teach, and how simulation may shape the future of healthcare training.</p>
+<div class="kicker">Patient care · Simulation education</div>
+<h1 class="article-title">From the Bedside to the Simulation Lab: A Registered Nurse's Journey into Healthcare Education</h1>
+<p class="article-deck">Exploring how clinical experience, mentorship, and simulation-based learning are shaping the next generation of healthcare professionals.</p>
+<div class="article-byline">By Aiza</div>
 
-   <h2>A Career Built Around Helping Others</h2>
-   <p>When I asked what initially inspired him to pursue nursing, he explained that his decision came from witnessing the importance of supporting people during difficult periods in their lives.</p>
-   <p>Through experiences within his own family, he recognized how much the right care and support could help someone regain independence and confidence after becoming ill. For him, nursing was an opportunity to make a meaningful difference in people's lives, not only during treatment but also throughout their recovery.</p>
-   <p>He explained that nursing offers opportunities across many different healthcare environments. Registered nurses can work in acute care hospitals, emergency departments, intensive care units, outpatient settings, long-term care, and public health.</p>
-   <p>One aspect of nursing that stood out to me was how much the profession allows individuals to grow and explore different career directions. As he explained, gaining clinical experience can open doors to other opportunities, including mentorship and education.</p>
+<figure class="article-figure">
+<div class="portrait-placeholder">Ahmed Ullah Sayed's approved portrait will appear here.</div>
+<figcaption>Ahmed Ullah Sayed shares his journey from clinical nursing into healthcare education and the growing role of simulation in preparing future healthcare professionals. <a href="https://www.tehn.ca/about-us/newsroom/iammgh-meet-ahmed-ullah-sayed" target="_blank" rel="noopener">Read his Michael Garron Hospital profile.</a></figcaption>
+</figure>
 
-   <h2>From Patient Care to Teaching Future Healthcare Professionals</h2>
-   <p>One of the most interesting parts of our conversation was learning about his transition from working as a registered nurse to becoming a simulation educator.</p>
-   <p>He explained that mentorship is already an important part of clinical nursing. Experienced healthcare professionals regularly support students and newly graduated nurses during their clinical placements, helping them apply what they have learned in school.</p>
-   <p>However, he described education as an opportunity to extend that impact even further. When a healthcare professional teaches another individual, that person may go on to care for hundreds or even thousands of patients throughout their career.</p>
-   <p>This perspective made me think differently about the role of healthcare educators. Their impact is not limited to the individuals they teach. The knowledge and skills they help develop can eventually influence the quality of care received by many patients.</p>
+<!-- INTERVIEW AUDIO PLAYER -->
+<section class="article-audio" aria-label="Interview recording">
+<div class="kicker">Listen to the conversation</div>
+<h2>Full interview recording</h2>
+<p>Listen to the conversation with Ahmed Ullah Sayed about his nursing journey, simulation education, and advice for students interested in healthcare.</p>
 
-   <h2>Learning Through Simulation: More Than Just Practice</h2>
-   <p>So, what exactly makes simulation-based education valuable? He described simulation as training in a realistic environment, emphasizing the importance of learning by doing.</p>
-   <p>Rather than only learning concepts through textbooks or classroom instruction, students can practise skills and respond to realistic clinical situations in a controlled learning environment.</p>
-   <p>However, he explained that developing an effective simulation scenario involves much more than simply creating a realistic situation. One of the biggest challenges is planning and setting clear learning objectives.</p>
-   <p>He explained that simulation scenarios should have a manageable number of objectives. For example, trying to achieve ten learning objectives in a ten-minute simulation is unrealistic. Instead, focusing on two or three clear objectives can make the experience more effective.</p>
-   <p>He also emphasized that simulation needs to be appropriate for the learner's experience level. A beginner may benefit from a simpler scenario, while a more advanced learner may be ready for a more complex clinical situation.</p>
-   <p>This helped me recognize that effective simulation is not necessarily about making scenarios as complicated as possible. It is about designing experiences that support meaningful learning.</p>
+<audio controls preload="metadata">
+<source src="./recording-2026-12-11-102036.mp3" type="audio/mpeg">
+Your browser does not support the audio player.
+</audio>
 
-   <figure class="article-figure">
-    <img src="https://www.tehn.ca/sites/default/files/styles/inline_image/public/images/2023-09/4.jpg?itok=5NQm2RAy" alt="Healthcare professionals practising with a patient simulator in the Rands Family Simulation Centre at Michael Garron Hospital" loading="lazy">
-    <figcaption>Inside the Rands Family Simulation Centre at Michael Garron Hospital, where healthcare learners can practise clinical skills and develop their confidence in a realistic training environment. Photo: <a href="https://www.tehn.ca/about-us/newsroom/future-immersive-learning-mgh-celebrates-grand-opening-rands-family-simulation" target="_blank" rel="noopener">Michael Garron Hospital</a>.</figcaption>
-   </figure>
+<p>
+If the player does not load, 
+<a href="./recording-2026-12-11-102036.mp3" target="_blank" rel="noopener">open the full interview recording here.</a>
+</p>
+</section>
 
-   <h2>The Future of Simulation: Technology and Artificial Intelligence</h2>
-   <p>As healthcare continues to evolve, technology is also changing the way healthcare professionals learn.</p>
-   <p>When I asked how he sees simulation education developing over the next several years, he highlighted several possibilities. He discussed the growing capabilities of high-fidelity mannequins, which can speak and respond to treatments during simulated clinical scenarios.</p>
-   <p>He also described the potential for artificial intelligence to be incorporated into simulation mannequins, particularly to help healthcare professionals develop their communication skills through realistic conversations.</p>
-   <p>Another area he discussed was virtual simulation. This could provide additional learning opportunities when in-person simulation is not possible, allowing more healthcare professionals to access training.</p>
-   <p>What I found particularly interesting was that these developments are not simply about making simulation more technologically advanced. They also create new opportunities to improve how healthcare professionals communicate, practise, and prepare for patient care.</p>
+<div class="article-body">
 
-   <h2>Measuring the Impact of Simulation</h2>
-   <p>One of the most thought-provoking parts of our conversation came when I asked what he hopes the next generation of healthcare professionals will accomplish in simulation education. His answer focused on something that can sometimes be overlooked: measurement.</p>
-   <p>He explained that as simulation education continues to grow, it is important to evaluate what learners are actually gaining from these experiences. Are healthcare professionals becoming more competent? Are their clinical skills improving? More importantly, are these improvements leading to better patient outcomes?</p>
-   <p>He emphasized the importance of measuring whether simulation can contribute to improved patient care, including reducing complications and improving outcomes.</p>
-   <p>This stood out to me because it highlights an important distinction between simply providing more training and understanding whether that training is actually making a difference. Simulation has enormous potential, but measuring its effectiveness is essential to understanding its long-term value.</p>
+<p>When we think about healthcare, we often picture doctors, nurses, and other professionals providing direct care to patients. However, behind every healthcare professional is years of education, clinical experience, and preparation. Some of that preparation happens in an environment that patients may never see: the simulation lab.</p>
 
-   <h2>Advice for Students Considering Healthcare</h2>
-   <p>Toward the end of our conversation, I asked what advice he would give students who are considering nursing, medicine, or another healthcare-related career.</p>
-   <p>His recommendation was simple: gain exposure to the healthcare environment before making a decision. He encouraged students to volunteer in hospitals, explore different departments, and speak with professionals working in various healthcare careers.</p>
-   <p>He also mentioned opportunities such as Take Our Kids to Work Day and healthcare professions programs, which allow students to observe different professionals and gain a better understanding of what their daily responsibilities involve.</p>
-   <p>His advice reminded me that choosing a healthcare career should involve more than simply being interested in science or medicine. It also requires understanding the realities of working with people, supporting patients, and contributing to a healthcare team.</p>
+<p>As a co-op student in the Simulation Centre at Michael Garron Hospital, I've had the opportunity to experience a different side of healthcare. My time there has made me increasingly interested in how simulation-based education prepares healthcare professionals for real clinical environments.</p>
 
-   <h2>Looking Beyond the White Coat</h2>
-   <p>Speaking with a healthcare professional whose career has evolved from direct patient care into education gave me a new perspective on the many roles that contribute to healthcare.</p>
-   <p>Before this conversation, I understood simulation primarily through my own experience as a co-op student. However, hearing about the planning, teaching, and evaluation involved in simulation education helped me appreciate the work that takes place behind the scenes.</p>
-   <p>What stood out to me most was the idea that healthcare education has an impact far beyond the classroom or simulation lab. By preparing one healthcare professional to provide better care, educators can indirectly influence the experiences of countless patients.</p>
-   <p>Healthcare is not limited to the individuals we see providing treatment. It also includes the people who teach, mentor, research, and prepare the next generation.</p>
-   <p><em>And sometimes, understanding healthcare means looking beyond the white coat.</em></p>
-  </div>
-  <div class="article-end">This interview is shared with the participant's permission. The views and experiences described are the interviewee's own. No patient-identifying information is included.</div>
-  <div style="margin-top:30px"><button class="back-link" data-goto="interviews">← Return to all interviews</button></div>
- </div>
+<p>To explore this further, I spoke with Ahmed Ullah Sayed, a registered nurse whose career has grown into healthcare education and simulation. Our conversation offered a closer look at his professional journey, what inspires him to teach, and how simulation may shape the future of healthcare training.</p>
+
+<h2>A Career Built Around Helping Others</h2>
+
+<p>When I asked what initially inspired him to pursue nursing, he explained that his decision came from witnessing the importance of supporting people during difficult periods in their lives.</p>
+
+<p>Through experiences within his own family, he recognized how much the right care and support could help someone regain independence and confidence after becoming ill. For him, nursing was an opportunity to make a meaningful difference in people's lives, not only during treatment but also throughout their recovery.</p>
+
+<p>He explained that nursing offers opportunities across many different healthcare environments. Registered nurses can work in acute care hospitals, emergency departments, intensive care units, outpatient settings, long-term care, and public health.</p>
+
+<p>One aspect of nursing that stood out to me was how much the profession allows individuals to grow and explore different career directions. As he explained, gaining clinical experience can open doors to other opportunities, including mentorship and education.</p>
+
+<h2>From Patient Care to Teaching Future Healthcare Professionals</h2>
+
+<p>One of the most interesting parts of our conversation was learning about his transition from working as a registered nurse to becoming a simulation educator.</p>
+
+<p>He explained that mentorship is already an important part of clinical nursing. Experienced healthcare professionals regularly support students and newly graduated nurses during their clinical placements, helping them apply what they have learned in school.</p>
+
+<p>However, he described education as an opportunity to extend that impact even further. When a healthcare professional teaches another individual, that person may go on to care for hundreds or even thousands of patients throughout their career.</p>
+
+<p>This perspective made me think differently about the role of healthcare educators. Their impact is not limited to the individuals they teach. The knowledge and skills they help develop can eventually influence the quality of care received by many patients.</p>
+
+<h2>Learning Through Simulation: More Than Just Practice</h2>
+
+<p>So, what exactly makes simulation-based education valuable? He described simulation as training in a realistic environment, emphasizing the importance of learning by doing.</p>
+
+<p>Rather than only learning concepts through textbooks or classroom instruction, students can practise skills and respond to realistic clinical situations in a controlled learning environment.</p>
+
+<p>However, he explained that developing an effective simulation scenario involves much more than simply creating a realistic situation. One of the biggest challenges is planning and setting clear learning objectives.</p>
+
+<p>He explained that simulation scenarios should have a manageable number of objectives. For example, trying to achieve ten learning objectives in a ten-minute simulation is unrealistic. Instead, focusing on two or three clear objectives can make the experience more effective.</p>
+
+<p>He also emphasized that simulation needs to be appropriate for the learner's experience level. A beginner may benefit from a simpler scenario, while a more advanced learner may be ready for a more complex clinical situation.</p>
+
+<p>This helped me recognize that effective simulation is not necessarily about making scenarios as complicated as possible. It is about designing experiences that support meaningful learning.</p>
+
+<figure class="article-figure">
+<img src="https://www.tehn.ca/sites/default/files/styles/inline_image/public/images/2023-09/4.jpg?itok=5NQm2RAy" alt="Healthcare professionals practising with a patient simulator in the Rands Family Simulation Centre at Michael Garron Hospital" loading="lazy">
+<figcaption>Inside the Rands Family Simulation Centre at Michael Garron Hospital, where healthcare learners can practise clinical skills and develop their confidence in a realistic training environment. Photo: <a href="https://www.tehn.ca/about-us/newsroom/future-immersive-learning-mgh-celebrates-grand-opening-rands-family-simulation" target="_blank" rel="noopener">Michael Garron Hospital</a>.</figcaption>
+</figure>
+
+<h2>The Future of Simulation: Technology and Artificial Intelligence</h2>
+
+<p>As healthcare continues to evolve, technology is also changing the way healthcare professionals learn.</p>
+
+<p>When I asked how he sees simulation education developing over the next several years, he highlighted several possibilities. He discussed the growing capabilities of high-fidelity mannequins, which can speak and respond to treatments during simulated clinical scenarios.</p>
+
+<p>He also described the potential for artificial intelligence to be incorporated into simulation mannequins, particularly to help healthcare professionals develop their communication skills through realistic conversations.</p>
+
+<p>Another area he discussed was virtual simulation. This could provide additional learning opportunities when in-person simulation is not possible, allowing more healthcare professionals to access training.</p>
+
+<p>What I found particularly interesting was that these developments are not simply about making simulation more technologically advanced. They also create new opportunities to improve how healthcare professionals communicate, practise, and prepare for patient care.</p>
+
+<h2>Measuring the Impact of Simulation</h2>
+
+<p>One of the most thought-provoking parts of our conversation came when I asked what he hopes the next generation of healthcare professionals will accomplish in simulation education. His answer focused on something that can sometimes be overlooked: measurement.</p>
+
+<p>He explained that as simulation education continues to grow, it is important to evaluate what learners are actually gaining from these experiences. Are healthcare professionals becoming more competent? Are their clinical skills improving? More importantly, are these improvements leading to better patient outcomes?</p>
+
+<p>He emphasized the importance of measuring whether simulation can contribute to improved patient care, including reducing complications and improving outcomes.</p>
+
+<p>This stood out to me because it highlights an important distinction between simply providing more training and understanding whether that training is actually making a difference. Simulation has enormous potential, but measuring its effectiveness is essential to understanding its long-term value.</p>
+
+<h2>Advice for Students Considering Healthcare</h2>
+
+<p>Toward the end of our conversation, I asked what advice he would give students who are considering nursing, medicine, or another healthcare-related career.</p>
+
+<p>His recommendation was simple: gain exposure to the healthcare environment before making a decision. He encouraged students to volunteer in hospitals, explore different departments, and speak with professionals working in various healthcare careers.</p>
+
+<p>He also mentioned opportunities such as Take Our Kids to Work Day and healthcare professions programs, which allow students to observe different professionals and gain a better understanding of what their daily responsibilities involve.</p>
+
+<p>His advice reminded me that choosing a healthcare career should involve more than simply being interested in science or medicine. It also requires understanding the realities of working with people, supporting patients, and contributing to a healthcare team.</p>
+
+<h2>Looking Beyond the White Coat</h2>
+
+<p>Speaking with a healthcare professional whose career has evolved from direct patient care into education gave me a new perspective on the many roles that contribute to healthcare.</p>
+
+<p>Before this conversation, I understood simulation primarily through my own experience as a co-op student. However, hearing about the planning, teaching, and evaluation involved in simulation education helped me appreciate the work that takes place behind the scenes.</p>
+
+<p>What stood out to me most was the idea that healthcare education has an impact far beyond the classroom or simulation lab. By preparing one healthcare professional to provide better care, educators can indirectly influence the experiences of countless patients.</p>
+
+<p>Healthcare is not limited to the individuals we see providing treatment. It also includes the people who teach, mentor, research, and prepare the next generation.</p>
+
+<p><em>And sometimes, understanding healthcare means looking beyond the white coat.</em></p>
+
+</div>
+
+<div class="article-end">This interview is shared with the participant's permission. The views and experiences described are the interviewee's own. No patient-identifying information is included.</div>
+
+<div style="margin-top:30px">
+<button class="back-link" data-goto="interviews">← Return to all interviews</button>
+</div>
+
+</div>
 </section>
 
 <section class="page" id="research">
- <div class="research-intro"><div class="kicker">Curiosity, questions & evidence</div><h1>Research in the Making</h1><p>A student-led research project currently in development, exploring the relationship between screen time and sleep. The goal is to turn an everyday question into a thoughtful, evidence-informed investigation.</p></div>
- <section class="section"><div class="inner">
-  <div class="research-grid">
-   <article class="research-card"><div class="kicker">Current research project / 01</div><div class="research-number">01</div><h2>Screen Time & Sleep</h2><p>This project will investigate whether, and how, patterns of screen use are associated with sleep among students. It will explore questions such as whether overall screen time, evening device use, and the timing of screen exposure relate to sleep duration and students’ perceptions of sleep quality.</p><p><strong>Working research question</strong><br>What is the relationship between students’ screen-time habits—particularly in the evening—and their sleep duration and self-reported sleep quality?</p></article>
-   <article class="research-card"><div class="kicker">What I hope to explore</div><h2>From everyday habits to data.</h2><ul><li>Patterns in daily and evening screen use.</li><li>Self-reported sleep duration and sleep quality.</li><li>Whether associations differ across screen-use habits.</li><li>How findings compare with existing scientific literature.</li></ul></article>
-  </div>
-  <div class="kicker" style="margin-top:55px">Currently in development</div><h2>Building the study step by step.</h2>
-  <div class="phase-list"><div class="phase"><div class="meta">Stage 01</div><strong>Research</strong><p>Review existing studies, refine the research question, and decide which variables can be measured responsibly.</p></div><div class="phase"><div class="meta">Stage 02</div><strong>Collect</strong><p>Develop an appropriate, voluntary and privacy-conscious way to gather data, subject to any required approvals.</p></div><div class="phase"><div class="meta">Stage 03</div><strong>Analyze</strong><p>Explore patterns, visualize results, consider limitations, and share findings alongside relevant sources.</p></div></div>
-  <div class="disclaimer"><strong>Research status:</strong> This project is in the planning stage. No data have been collected and no results or conclusions are available yet. A correlation, if observed, would not by itself show that screen time causes changes in sleep. Any data collection involving students—especially minors—will require careful attention to privacy, voluntary participation, consent, and any applicable school or research-ethics approval.</div>
-  <div class="research-grid" style="margin-top:28px"><article class="research-card"><div class="kicker">How interviews connect</div><h2>Conversations can spark questions.</h2><p>Beyond the White Coat interviews may help introduce relevant perspectives and inspire future questions about health, behaviour, and research. Interview conversations will remain separate from the screen-time and sleep dataset unless a distinct, appropriate consent and approval process is established.</p></article><article class="research-card"><div class="kicker">Follow the progress</div><h2>More to come.</h2><p>This page will be updated as the research question, background literature, methodology, and analysis develop. When the project reaches that stage, it will share its findings transparently—including limitations and references.</p></article></div>
- </div></section>
+<div class="intro">
+<div class="kicker">Curiosity, questions & evidence</div>
+<h1>Research in the Making</h1>
+<p>A student-led research project currently in development, exploring the relationship between screen time and sleep. The goal is to turn an everyday question into a thoughtful, evidence-informed investigation.</p>
+</div>
+
+<section class="section">
+<div class="inner">
+
+<div class="research-grid">
+<article class="research-card">
+<div class="kicker">Current research project / 01</div>
+<div class="research-number">01</div>
+<h2>Screen Time & Sleep</h2>
+<p>This project will investigate whether, and how, patterns of screen use are associated with sleep among students. It will explore questions such as whether overall screen time, evening device use, and the timing of screen exposure relate to sleep duration and students’ perceptions of sleep quality.</p>
+<p><strong>Working research question</strong><br>What is the relationship between students’ screen-time habits—particularly in the evening—and their sleep duration and self-reported sleep quality?</p>
+</article>
+
+<article class="research-card">
+<div class="kicker">What I hope to explore</div>
+<h2>From everyday habits to data.</h2>
+<ul>
+<li>Patterns in daily and evening screen use.</li>
+<li>Self-reported sleep duration and sleep quality.</li>
+<li>Whether associations differ across screen-use habits.</li>
+<li>How findings compare with existing scientific literature.</li>
+</ul>
+</article>
+</div>
+
+<div class="kicker" style="margin-top:55px">Currently in development</div>
+<h2>Building the study step by step.</h2>
+
+<div class="phase-list">
+<div class="phase"><div class="meta">Stage 01</div><strong>Research</strong><p>Review existing studies, refine the research question, and decide which variables can be measured responsibly.</p></div>
+<div class="phase"><div class="meta">Stage 02</div><strong>Collect</strong><p>Develop an appropriate, voluntary and privacy-conscious way to gather data, subject to any required approvals.</p></div>
+<div class="phase"><div class="meta">Stage 03</div><strong>Analyze</strong><p>Explore patterns, visualize results, consider limitations, and share findings alongside relevant sources.</p></div>
+</div>
+
+<div class="disclaimer"><strong>Research status:</strong> This project is in the planning stage. No data have been collected and no results or conclusions are available yet. A correlation, if observed, would not by itself show that screen time causes changes in sleep. Any data collection involving students—especially minors—will require careful attention to privacy, voluntary participation, consent, and any applicable school or research-ethics approval.</div>
+
+<div class="research-grid" style="margin-top:28px">
+<article class="research-card">
+<div class="kicker">How interviews connect</div>
+<h2>Conversations can spark questions.</h2>
+<p>Beyond the White Coat interviews may help introduce relevant perspectives and inspire future questions about health, behaviour, and research. Interview conversations will remain separate from the screen-time and sleep dataset unless a distinct, appropriate consent and approval process is established.</p>
+</article>
+
+<article class="research-card">
+<div class="kicker">Follow the progress</div>
+<h2>More to come.</h2>
+<p>This page will be updated as the research question, background literature, methodology, and analysis develop. When the project reaches that stage, it will share its findings transparently—including limitations and references.</p>
+</article>
+</div>
+
+</div>
 </section>
+</section>
+
 </main>
-<footer class="footer"><span class="brandname">Beyond the White Coat</span><span>People · Stories · Science</span><span>© 2026 Beyond the White Coat</span></footer>
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modalbox"><button class="close" id="close" aria-label="Close">×</button><div class="kicker">Beyond the White Coat / Interview</div><h2 id="modalTitle">Interview coming soon</h2><p id="modalText">This conversation is being prepared. Once the interview is completed and the participant has approved publication, this space will feature their career journey, insights, and reflections on the future of healthcare.</p><div class="notice">Interviews are shared with participants' permission. No patient information or confidential workplace details should be included.</div></div></div>
+
+<footer class="footer">
+<span class="brandname">Beyond the White Coat</span>
+<span>People · Stories · Science</span>
+<span>© 2026 Beyond the White Coat</span>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+<div class="modalbox">
+<button class="close" id="close" aria-label="Close">×</button>
+<div class="kicker">Beyond the White Coat / Interview</div>
+<h2 id="modalTitle">Interview coming soon</h2>
+<p id="modalText">This conversation is being prepared. Once the interview is completed and the participant has approved publication, this space will feature their career journey, insights, and reflections on the future of healthcare.</p>
+<div class="notice">Interviews are shared with participants' permission. No patient information or confidential workplace details should be included.</div>
+</div>
+</div>
+
 <script>
-const pages=[...document.querySelectorAll('.page')], nav=[...document.querySelectorAll('nav button[data-page]')];
-function showPage(id){pages.forEach(p=>p.classList.toggle('active',p.id===id));nav.forEach(n=>n.classList.toggle('active',n.dataset.page===id));document.querySelector('nav').classList.remove('open');window.scrollTo({top:0,behavior:'smooth'});history.replaceState(null,'','#'+id)}
+const pages=[...document.querySelectorAll('.page')];
+const nav=[...document.querySelectorAll('nav button[data-page]')];
+
+function showPage(id){
+pages.forEach(p=>p.classList.toggle('active',p.id===id));
+nav.forEach(n=>n.classList.toggle('active',n.dataset.page===id));
+document.querySelector('nav').classList.remove('open');
+window.scrollTo({top:0,behavior:'smooth'});
+history.replaceState(null,'','#'+id);
+}
+
 nav.forEach(n=>n.addEventListener('click',()=>showPage(n.dataset.page)));
-document.querySelectorAll('[data-goto]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();showPage(a.dataset.goto)}));
-document.getElementById('menuBtn').addEventListener('click',()=>document.querySelector('nav').classList.toggle('open'));
-if(['#interviews','#research'].includes(location.hash))showPage(location.hash.slice(1));
-const filters=[...document.querySelectorAll('.filter')], search=document.getElementById('search'), cards=[...document.querySelectorAll('#interviewCards .card')];
-function filterCards(){const f=document.querySelector('.filter.active').dataset.filter,q=search.value.toLowerCase();let count=0;cards.forEach(c=>{const ok=(f==='all'||c.dataset.category===f)&&c.innerText.toLowerCase().includes(q);c.style.display=ok?'':'none';if(ok)count++});document.getElementById('empty').style.display=count?'none':'block'}
-filters.forEach(b=>b.addEventListener('click',()=>{filters.forEach(x=>x.classList.remove('active'));b.classList.add('active');filterCards()}));search.addEventListener('input',filterCards);
-const modal=document.getElementById('modal');function openModal(name, bio){document.getElementById('modalTitle').textContent=name;document.getElementById('modalText').textContent=bio||'This profile introduces the profession and the perspectives it brings to healthcare. More details will be added as the interview is prepared.';modal.classList.add('open');document.body.style.overflow='hidden'}function closeModal(){modal.classList.remove('open');document.body.style.overflow=''}
-document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>openModal(b.dataset.open,b.dataset.bio)));document.getElementById('close').addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
-</script></body></html>
+
+document.querySelectorAll('[data-goto]').forEach(a=>
+a.addEventListener('click',e=>{
+e.preventDefault();
+showPage(a.dataset.goto);
+})
+);
+
+document.getElementById('menuBtn').addEventListener('click',()=>{
+document.querySelector('nav').classList.toggle('open');
+});
+
+if(['#interviews','#research','#ahmed-feature'].includes(location.hash)){
+showPage(location.hash.slice(1));
+}
+
+const filters=[...document.querySelectorAll('.filter')];
+const search=document.getElementById('search');
+const cards=[...document.querySelectorAll('#interviewCards .card')];
+
+function filterCards(){
+const f=document.querySelector('.filter.active').dataset.filter;
+const q=search.value.toLowerCase();
+let count=0;
+
+cards.forEach(c=>{
+const ok=(f==='all'||c.dataset.category===f)&&c.innerText.toLowerCase().includes(q);
+c.style.display=ok?'':'none';
+if(ok)count++;
+});
+
+document.getElementById('empty').style.display=count?'none':'block';
+}
+
+filters.forEach(b=>b.addEventListener('click',()=>{
+filters.forEach(x=>x.classList.remove('active'));
+b.classList.add('active');
+filterCards();
+}));
+
+search.addEventListener('input',filterCards);
+
+const modal=document.getElementById('modal');
+
+function openModal(name,bio){
+document.getElementById('modalTitle').textContent=name;
+document.getElementById('modalText').textContent=bio||'This profile introduces the profession and the perspectives it brings to healthcare. More details will be added as the interview is prepared.';
+modal.classList.add('open');
+document.body.style.overflow='hidden';
+}
+
+function closeModal(){
+modal.classList.remove('open');
+document.body.style.overflow='';
+}
+
+document.querySelectorAll('[data-open]').forEach(b=>
+b.addEventListener('click',()=>openModal(b.dataset.open,b.dataset.bio))
+);
+
+document.getElementById('close').addEventListener('click',closeModal);
+
+modal.addEventListener('click',e=>{
+if(e.target===modal)closeModal();
+});
+
+document.addEventListener('keydown',e=>{
+if(e.key==='Escape')closeModal();
+});
+</script>
+
+</body>
+</html>
