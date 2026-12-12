@@ -103,6 +103,7 @@ h2{font:500 clamp(34px,4vw,52px)/1.12 var(--serif);margin:12px 0 22px}
 .phase strong{display:block;font:500 20px var(--serif);margin:9px 0}
 .phase p{font-size:12px;line-height:1.7;color:var(--muted);margin:0}
 .disclaimer{margin-top:22px;background:#eeeadf;border-left:2px solid var(--gold);padding:17px 20px;font-size:11px;line-height:1.8;color:var(--muted)}
+
 @media(max-width:800px){
 .research-grid{grid-template-columns:1fr}
 .phase-list{grid-template-columns:1fr}
@@ -141,7 +142,7 @@ nav.open{display:flex}
 .article-audio{background:#e8e3d8;padding:25px;margin:30px 0 38px;border:1px solid #d6d0c4}
 .article-audio h2{font-size:25px;margin:8px 0 12px}
 .article-audio p{font-size:12px;color:var(--muted);line-height:1.7}
-.article-audio audio{width:100%;margin-top:10px}
+.article-audio audio{display:block;width:100%;min-height:54px;margin-top:10px}
 .article-audio a{color:#806b3f;text-decoration:underline}
 .article-figure{margin:35px 0 42px}
 .article-figure img{display:block;width:100%;max-height:520px;object-fit:cover;filter:saturate(.78)}
@@ -217,22 +218,18 @@ nav.open{display:flex}
 <a href="#interviews" class="smalllink" data-goto="interviews">View all interviews ↗</a>
 </div>
 <div class="cards">
-
 <article class="card">
 <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=900&q=80" alt="Neuroscience">
 <div class="cardbody"><div class="meta">01 / Brain & nervous system</div><h3>Neurology</h3><p>Exploring neuroscience, brain health, and the research shaping our understanding of the nervous system.</p><button data-open="Dr. Gillian Einstein — Neurology">Explore perspective ↗</button></div>
 </article>
-
 <article class="card">
 <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=80" alt="Nursing">
 <div class="cardbody"><div class="meta">02 / Patient care</div><h3>Registered Nursing</h3><p>A closer look at patient care, clinical teamwork, and simulation-based education.</p><button data-open="Ahmed Ullah Sayed — Registered Nurse">Explore perspective ↗</button></div>
 </article>
-
 <article class="card">
 <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=80" alt="Medical laboratory">
 <div class="cardbody"><div class="meta">03 / Discovery & diagnostics</div><h3>Oncology</h3><p>Exploring cancer care, treatment, research, and the people supporting patients through it.</p><button data-open="Oncologist">Explore perspective ↗</button></div>
 </article>
-
 </div>
 </div>
 </section>
@@ -268,37 +265,83 @@ nav.open{display:flex}
 
 <article class="card" data-category="brain">
 <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=900&q=80" alt="Brain and neuroscience">
-<div class="cardbody"><div class="meta">01 / Neurology</div><h3>Dr. Gillian Einstein</h3><p>Professor of Psychology and neuroscientist at the University of Toronto, exploring questions related to brain health and neuroscience.</p><span class="status">Interview planned</span><button data-open="Dr. Gillian Einstein — Neurology" data-bio="Dr. Gillian Einstein is a Professor of Psychology and neuroscientist at the University of Toronto. Her work explores brain health and neuroscience, bringing an interdisciplinary perspective to questions about the brain and human experience.">View perspective ↗</button></div>
+<div class="cardbody">
+<div class="meta">01 / Neurology</div>
+<h3>Dr. Gillian Einstein</h3>
+<p>Professor of Psychology and neuroscientist at the University of Toronto, exploring questions related to brain health and neuroscience.</p>
+<span class="status">Interview planned</span>
+<button data-open="Dr. Gillian Einstein — Neurology" data-bio="Dr. Gillian Einstein is a Professor of Psychology and neuroscientist at the University of Toronto.
+Her work explores brain health and neuroscience, bringing an interdisciplinary perspective to questions about the brain and human experience.">View perspective ↗</button>
+</div>
 </article>
 
 <article class="card" data-category="care">
 <img src="https://www.tehn.ca/sites/default/files/styles/inline_image/public/images/2023-09/4.jpg?itok=5NQm2RAy" alt="Healthcare learners practising in the Rands Family Simulation Centre at Michael Garron Hospital">
-<div class="cardbody"><div class="meta">02 / Patient care & education</div><h3>Ahmed Ullah Sayed</h3><p>Registered nurse and Manager of the Rands Family Simulation Centre at Michael Garron Hospital, sharing his journey into simulation education.</p><span class="status">Interview published</span><button data-goto="ahmed-feature">Read feature ↗</button></div>
+<div class="cardbody">
+<div class="meta">02 / Patient care & education</div>
+<h3>Ahmed Ullah Sayed</h3>
+<p>Registered nurse and Manager of the Rands Family Simulation Centre at Michael Garron Hospital, sharing his journey into simulation education.</p>
+<span class="status">Interview published</span>
+<button data-goto="ahmed-feature">Read feature ↗</button>
+</div>
 </article>
 
 <article class="card" data-category="behavior">
 <img src="https://images.unsplash.com/photo-1551847677-dc82d764e1eb?auto=format&fit=crop&w=900&q=80" alt="Behavioral psychology and human behavior">
-<div class="cardbody"><div class="meta">03 / Behavioral psychology</div><h3>Dr. John R. Schafer</h3><p>Psychologist and retired FBI Special Agent known for his work on human behavior and interpersonal communication.</p><span class="status">Interview planned</span><button data-open="Dr. John R. Schafer — Behavioral Psychology" data-bio="Dr. John R. Schafer is a psychologist and retired FBI Special Agent who served as a behavioral analyst. He is an author and educator whose work explores human behavior, rapport-building, persuasion, and communication.">View perspective ↗</button></div>
+<div class="cardbody">
+<div class="meta">03 / Behavioral psychology</div>
+<h3>Dr. John R. Schafer</h3>
+<p>Psychologist and retired FBI Special Agent known for his work on human behavior and interpersonal communication.</p>
+<span class="status">Interview planned</span>
+<button data-open="Dr. John R. Schafer — Behavioral Psychology" data-bio="Dr. John R. Schafer is a psychologist and retired FBI Special Agent who served as a behavioral analyst.
+He is an author and educator whose work explores human behavior, rapport-building, persuasion, and communication.">View perspective ↗</button>
+</div>
 </article>
 
 <article class="card" data-category="science">
 <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=80" alt="Medical laboratory research">
-<div class="cardbody"><div class="meta">04 / Diagnostics</div><h3>Medical Laboratory Technologist</h3><p>The precision, technology, and scientific work that support diagnosis and medical decisions.</p><span class="status">Interview coming soon</span><button data-open="Medical Laboratory Technologist" data-bio="Medical Laboratory Technologists play an essential role in healthcare by analyzing patient samples and producing laboratory results that help clinicians investigate, diagnose, and monitor health conditions.">View perspective ↗</button></div>
+<div class="cardbody">
+<div class="meta">04 / Diagnostics</div>
+<h3>Medical Laboratory Technologist</h3>
+<p>The precision, technology, and scientific work that support diagnosis and medical decisions.</p>
+<span class="status">Interview coming soon</span>
+<button data-open="Medical Laboratory Technologist" data-bio="Medical Laboratory Technologists play an essential role in healthcare by analyzing patient samples and producing laboratory results that help clinicians investigate, diagnose, and monitor health conditions.">View perspective ↗</button>
+</div>
 </article>
 
 <article class="card" data-category="care">
 <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=900&q=80" alt="Respiratory therapist">
-<div class="cardbody"><div class="meta">05 / Respiratory care</div><h3>Respiratory Therapist</h3><p>Supporting patients with breathing and cardiopulmonary needs across a range of care settings.</p><span class="status">Interview coming soon</span><button data-open="Respiratory Therapist" data-bio="Respiratory Therapists are healthcare professionals who assess and support patients with breathing and cardiopulmonary conditions. Their work can involve respiratory treatments, monitoring, and collaboration with interprofessional care teams.">View perspective ↗</button></div>
+<div class="cardbody">
+<div class="meta">05 / Respiratory care</div>
+<h3>Respiratory Therapist</h3>
+<p>Supporting patients with breathing and cardiopulmonary needs across a range of care settings.</p>
+<span class="status">Interview coming soon</span>
+<button data-open="Respiratory Therapist" data-bio="Respiratory Therapists are healthcare professionals who assess and support patients with breathing and cardiopulmonary conditions.
+Their work can involve respiratory treatments, monitoring, and collaboration with interprofessional care teams.">View perspective ↗</button>
+</div>
 </article>
 
 <article class="card" data-category="oncology">
 <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80" alt="Oncology and cancer care">
-<div class="cardbody"><div class="meta">06 / Cancer care</div><h3>Oncologist</h3><p>Exploring cancer treatment, research, multidisciplinary care, and support for patients and families.</p><span class="status">Interview coming soon</span><button data-open="Oncologist" data-bio="Oncologists are physicians who specialize in diagnosing and treating cancer. Their work may involve developing treatment plans, coordinating with multidisciplinary teams, keeping up with research, and supporting patients throughout care.">View perspective ↗</button></div>
+<div class="cardbody">
+<div class="meta">06 / Cancer care</div>
+<h3>Oncologist</h3>
+<p>Exploring cancer treatment, research, multidisciplinary care, and support for patients and families.</p>
+<span class="status">Interview coming soon</span>
+<button data-open="Oncologist" data-bio="Oncologists are physicians who specialize in diagnosing and treating cancer.
+Their work may involve developing treatment plans, coordinating with multidisciplinary teams, keeping up with research, and supporting patients throughout care.">View perspective ↗</button>
+</div>
 </article>
 
 <article class="card" data-category="science">
 <div class="card-placeholder" aria-hidden="true"><span class="number">07</span><span class="label">Sleep medicine · Psychiatry</span></div>
-<div class="cardbody"><div class="meta">07 / Sleep medicine & psychiatry</div><h3>Dr. Michael Mak</h3><p>Sleep medicine specialist and staff psychiatrist at the Centre for Addiction and Mental Health (CAMH), and Associate Professor in the University of Toronto’s Department of Psychiatry.</p><span class="status">Interview agreed · Scheduling</span><button data-open="Dr. Michael Mak — Sleep Medicine & Psychiatry" data-bio="Dr. Michael Mak is a sleep medicine specialist and staff psychiatrist at the Centre for Addiction and Mental Health (CAMH), and an Associate Professor in the University of Toronto’s Department of Psychiatry. His academic interests include the management of insomnia, sleep disorders in psychiatric patients, medical education, and simulation as a teaching approach in psychiatry. He has agreed to participate in a Beyond the White Coat interview; scheduling is being arranged.">View perspective ↗</button></div>
+<div class="cardbody">
+<div class="meta">07 / Sleep medicine & psychiatry</div>
+<h3>Dr. Michael Mak</h3>
+<p>Sleep medicine specialist and staff psychiatrist at the Centre for Addiction and Mental Health (CAMH), and Associate Professor in the University of Toronto’s Department of Psychiatry.</p>
+<span class="status">Interview agreed · Scheduling</span>
+<button data-open="Dr. Michael Mak — Sleep Medicine & Psychiatry" data-bio="Dr. Michael Mak is a sleep medicine specialist and staff psychiatrist at the Centre for Addiction and Mental Health (CAMH), and an Associate Professor in the University of Toronto’s Department of Psychiatry. His academic interests include the management of insomnia, sleep disorders in psychiatric patients, medical education, and simulation as a teaching approach in psychiatry. He has agreed to participate in a Beyond the White Coat interview; scheduling is being arranged.">View perspective ↗</button>
+</div>
 </article>
 
 </div>
@@ -331,14 +374,23 @@ nav.open{display:flex}
 <h2>Full interview recording</h2>
 <p>Listen to the conversation with Ahmed Ullah Sayed about his nursing journey, simulation education, and advice for students interested in healthcare.</p>
 
-<audio controls preload="metadata">
-<source src="./recording-2026-12-11-102036.mp3" type="audio/mpeg">
+<audio
+id="ahmedInterviewAudio"
+controls
+preload="metadata"
+playsinline
+>
+<source src="./ahmed-ullah-sayed-interview.mp3" type="audio/mpeg">
 Your browser does not support the audio player.
 </audio>
 
+<p id="audioStatus" aria-live="polite">
+The interview recording will be ready to play when it has loaded.
+</p>
+
 <p>
-If the player does not load, 
-<a href="./recording-2026-12-11-102036.mp3" target="_blank" rel="noopener">open the full interview recording here.</a>
+If the player does not load,
+<a href="./ahmed-ullah-sayed-interview.mp3" target="_blank" rel="noopener">open the full interview recording here.</a>
 </p>
 </section>
 
@@ -351,37 +403,23 @@ If the player does not load,
 <p>To explore this further, I spoke with Ahmed Ullah Sayed, a registered nurse whose career has grown into healthcare education and simulation. Our conversation offered a closer look at his professional journey, what inspires him to teach, and how simulation may shape the future of healthcare training.</p>
 
 <h2>A Career Built Around Helping Others</h2>
-
 <p>When I asked what initially inspired him to pursue nursing, he explained that his decision came from witnessing the importance of supporting people during difficult periods in their lives.</p>
-
 <p>Through experiences within his own family, he recognized how much the right care and support could help someone regain independence and confidence after becoming ill. For him, nursing was an opportunity to make a meaningful difference in people's lives, not only during treatment but also throughout their recovery.</p>
-
 <p>He explained that nursing offers opportunities across many different healthcare environments. Registered nurses can work in acute care hospitals, emergency departments, intensive care units, outpatient settings, long-term care, and public health.</p>
-
 <p>One aspect of nursing that stood out to me was how much the profession allows individuals to grow and explore different career directions. As he explained, gaining clinical experience can open doors to other opportunities, including mentorship and education.</p>
 
 <h2>From Patient Care to Teaching Future Healthcare Professionals</h2>
-
 <p>One of the most interesting parts of our conversation was learning about his transition from working as a registered nurse to becoming a simulation educator.</p>
-
 <p>He explained that mentorship is already an important part of clinical nursing. Experienced healthcare professionals regularly support students and newly graduated nurses during their clinical placements, helping them apply what they have learned in school.</p>
-
 <p>However, he described education as an opportunity to extend that impact even further. When a healthcare professional teaches another individual, that person may go on to care for hundreds or even thousands of patients throughout their career.</p>
-
 <p>This perspective made me think differently about the role of healthcare educators. Their impact is not limited to the individuals they teach. The knowledge and skills they help develop can eventually influence the quality of care received by many patients.</p>
 
 <h2>Learning Through Simulation: More Than Just Practice</h2>
-
 <p>So, what exactly makes simulation-based education valuable? He described simulation as training in a realistic environment, emphasizing the importance of learning by doing.</p>
-
 <p>Rather than only learning concepts through textbooks or classroom instruction, students can practise skills and respond to realistic clinical situations in a controlled learning environment.</p>
-
 <p>However, he explained that developing an effective simulation scenario involves much more than simply creating a realistic situation. One of the biggest challenges is planning and setting clear learning objectives.</p>
-
 <p>He explained that simulation scenarios should have a manageable number of objectives. For example, trying to achieve ten learning objectives in a ten-minute simulation is unrealistic. Instead, focusing on two or three clear objectives can make the experience more effective.</p>
-
 <p>He also emphasized that simulation needs to be appropriate for the learner's experience level. A beginner may benefit from a simpler scenario, while a more advanced learner may be ready for a more complex clinical situation.</p>
-
 <p>This helped me recognize that effective simulation is not necessarily about making scenarios as complicated as possible. It is about designing experiences that support meaningful learning.</p>
 
 <figure class="article-figure">
@@ -390,47 +428,29 @@ If the player does not load,
 </figure>
 
 <h2>The Future of Simulation: Technology and Artificial Intelligence</h2>
-
 <p>As healthcare continues to evolve, technology is also changing the way healthcare professionals learn.</p>
-
 <p>When I asked how he sees simulation education developing over the next several years, he highlighted several possibilities. He discussed the growing capabilities of high-fidelity mannequins, which can speak and respond to treatments during simulated clinical scenarios.</p>
-
 <p>He also described the potential for artificial intelligence to be incorporated into simulation mannequins, particularly to help healthcare professionals develop their communication skills through realistic conversations.</p>
-
 <p>Another area he discussed was virtual simulation. This could provide additional learning opportunities when in-person simulation is not possible, allowing more healthcare professionals to access training.</p>
-
 <p>What I found particularly interesting was that these developments are not simply about making simulation more technologically advanced. They also create new opportunities to improve how healthcare professionals communicate, practise, and prepare for patient care.</p>
 
 <h2>Measuring the Impact of Simulation</h2>
-
 <p>One of the most thought-provoking parts of our conversation came when I asked what he hopes the next generation of healthcare professionals will accomplish in simulation education. His answer focused on something that can sometimes be overlooked: measurement.</p>
-
 <p>He explained that as simulation education continues to grow, it is important to evaluate what learners are actually gaining from these experiences. Are healthcare professionals becoming more competent? Are their clinical skills improving? More importantly, are these improvements leading to better patient outcomes?</p>
-
 <p>He emphasized the importance of measuring whether simulation can contribute to improved patient care, including reducing complications and improving outcomes.</p>
-
 <p>This stood out to me because it highlights an important distinction between simply providing more training and understanding whether that training is actually making a difference. Simulation has enormous potential, but measuring its effectiveness is essential to understanding its long-term value.</p>
 
 <h2>Advice for Students Considering Healthcare</h2>
-
 <p>Toward the end of our conversation, I asked what advice he would give students who are considering nursing, medicine, or another healthcare-related career.</p>
-
 <p>His recommendation was simple: gain exposure to the healthcare environment before making a decision. He encouraged students to volunteer in hospitals, explore different departments, and speak with professionals working in various healthcare careers.</p>
-
 <p>He also mentioned opportunities such as Take Our Kids to Work Day and healthcare professions programs, which allow students to observe different professionals and gain a better understanding of what their daily responsibilities involve.</p>
-
 <p>His advice reminded me that choosing a healthcare career should involve more than simply being interested in science or medicine. It also requires understanding the realities of working with people, supporting patients, and contributing to a healthcare team.</p>
 
 <h2>Looking Beyond the White Coat</h2>
-
 <p>Speaking with a healthcare professional whose career has evolved from direct patient care into education gave me a new perspective on the many roles that contribute to healthcare.</p>
-
 <p>Before this conversation, I understood simulation primarily through my own experience as a co-op student. However, hearing about the planning, teaching, and evaluation involved in simulation education helped me appreciate the work that takes place behind the scenes.</p>
-
 <p>What stood out to me most was the idea that healthcare education has an impact far beyond the classroom or simulation lab. By preparing one healthcare professional to provide better care, educators can indirectly influence the experiences of countless patients.</p>
-
 <p>Healthcare is not limited to the individuals we see providing treatment. It also includes the people who teach, mentor, research, and prepare the next generation.</p>
-
 <p><em>And sometimes, understanding healthcare means looking beyond the white coat.</em></p>
 
 </div>
@@ -603,6 +623,18 @@ if(e.target===modal)closeModal();
 
 document.addEventListener('keydown',e=>{
 if(e.key==='Escape')closeModal();
+});
+
+/* AUDIO PLAYER STATUS */
+const interviewAudio=document.getElementById('ahmedInterviewAudio');
+const audioStatus=document.getElementById('audioStatus');
+
+interviewAudio.addEventListener('canplay',()=>{
+audioStatus.textContent='The interview recording is ready to play.';
+});
+
+interviewAudio.addEventListener('error',()=>{
+audioStatus.textContent='The recording could not be loaded. Please check that ahmed-ullah-sayed-interview.mp3 is uploaded in the same repository folder as index.html.';
 });
 </script>
 
