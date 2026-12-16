@@ -83,6 +83,9 @@ h2{font:500 clamp(34px,4vw,52px)/1.12 var(--serif);margin:12px 0 22px}
 .empty{display:none;text-align:center;padding:50px;font:italic 26px var(--display);color:var(--muted)}
 .footer{background:#1f221f;color:#e9e5dc;padding:32px 6vw;display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:9px;letter-spacing:1.4px;text-transform:uppercase}
 .footer .brandname{font-size:22px;text-transform:none;letter-spacing:0}
+.instagram-link{display:inline-flex;align-items:center;gap:9px;color:#e9e5dc;text-transform:none;letter-spacing:.3px;font-size:12px;transition:color .2s}
+.instagram-link:hover{color:#c4aa70}
+.instagram-link svg{width:17px;height:17px;display:block;flex:none}
 .modal{position:fixed;inset:0;background:#111c;display:none;align-items:center;justify-content:center;padding:20px;z-index:30}
 .modal.open{display:flex}
 .modalbox{background:var(--paper);max-width:650px;width:100%;padding:42px;position:relative}
@@ -221,13 +224,10 @@ nav.open{display:flex}
 <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=900&q=80" alt="Neuroscience">
 <div class="cardbody"><div class="meta">01 / Brain & nervous system</div><h3>Neurology</h3><p>Exploring neuroscience, brain health, and the research shaping our understanding of the nervous system.</p><button data-open="Dr. Gillian Einstein — Neurology">Explore perspective ↗</button></div>
 </article>
-
-<!-- AHMED HOMEPAGE COVER: SIMULATION CENTRE PHOTO -->
 <article class="card">
 <img src="https://www.tehn.ca/sites/default/files/styles/inline_image/public/images/2023-09/4.jpg?itok=5NQm2RAy" alt="Healthcare learners practising in the Rands Family Simulation Centre at Michael Garron Hospital" loading="lazy">
 <div class="cardbody"><div class="meta">02 / Patient care</div><h3>Registered Nursing</h3><p>A closer look at patient care, clinical teamwork, and simulation-based education.</p><button data-open="Ahmed Ullah Sayed — Registered Nurse">Explore perspective ↗</button></div>
 </article>
-
 <article class="card">
 <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=80" alt="Medical laboratory">
 <div class="cardbody"><div class="meta">03 / Discovery & diagnostics</div><h3>Oncology</h3><p>Exploring cancer care, treatment, research, and the people supporting patients through it.</p><button data-open="Oncologist">Explore perspective ↗</button></div>
@@ -265,27 +265,25 @@ nav.open{display:flex}
 <div class="listing">
 <div class="cards" id="interviewCards">
 
-<article class="card" data-category="brain">
-<img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=900&q=80" alt="Brain and neuroscience">
-<div class="cardbody">
-<div class="meta">01 / Neurology</div>
-<h3>Dr. Gillian Einstein</h3>
-<p>Professor of Psychology and neuroscientist at the University of Toronto, exploring questions related to brain health and neuroscience.</p>
-<span class="status">Interview planned</span>
-<button data-open="Dr. Gillian Einstein — Neurology" data-bio="Dr. Gillian Einstein is a Professor of Psychology and neuroscientist at the University of Toronto.
-Her work explores brain health and neuroscience, bringing an interdisciplinary perspective to questions about the brain and human experience.">View perspective ↗</button>
-</div>
-</article>
-
-<!-- AHMED INTERVIEWS COVER: SIMULATION CENTRE PHOTO -->
 <article class="card" data-category="care">
 <img src="https://www.tehn.ca/sites/default/files/styles/inline_image/public/images/2023-09/4.jpg?itok=5NQm2RAy" alt="Healthcare learners practising in the Rands Family Simulation Centre at Michael Garron Hospital" loading="lazy">
 <div class="cardbody">
-<div class="meta">02 / Patient care & education</div>
+<div class="meta">01 / Patient care & education</div>
 <h3>Ahmed Ullah Sayed</h3>
 <p>Registered nurse and Manager of the Rands Family Simulation Centre at Michael Garron Hospital, sharing his journey into simulation education.</p>
 <span class="status">Interview published</span>
 <button data-goto="ahmed-feature">Read feature ↗</button>
+</div>
+</article>
+
+<article class="card" data-category="science">
+<div class="card-placeholder" aria-hidden="true"><span class="number">02</span><span class="label">Sleep medicine · Psychiatry</span></div>
+<div class="cardbody">
+<div class="meta">02 / Sleep medicine & psychiatry</div>
+<h3>Dr. Michael Mak</h3>
+<p>Sleep medicine specialist and staff psychiatrist at the Centre for Addiction and Mental Health (CAMH), and Associate Professor in the University of Toronto’s Department of Psychiatry.</p>
+<span class="status">Interview agreed · Scheduling</span>
+<button data-open="Dr. Michael Mak — Sleep Medicine & Psychiatry" data-bio="Dr. Michael Mak is a sleep medicine specialist and staff psychiatrist at the Centre for Addiction and Mental Health (CAMH), and an Associate Professor in the University of Toronto’s Department of Psychiatry. His academic interests include the management of insomnia, sleep disorders in psychiatric patients, medical education, and simulation as a teaching approach in psychiatry. He has agreed to participate in a Beyond the White Coat interview; scheduling is being arranged.">View perspective ↗</button>
 </div>
 </article>
 
@@ -301,10 +299,22 @@ He is an author and educator whose work explores human behavior, rapport-buildin
 </div>
 </article>
 
+<article class="card" data-category="brain">
+<img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=900&q=80" alt="Brain and neuroscience">
+<div class="cardbody">
+<div class="meta">04 / Neurology</div>
+<h3>Dr. Gillian Einstein</h3>
+<p>Professor of Psychology and neuroscientist at the University of Toronto, exploring questions related to brain health and neuroscience.</p>
+<span class="status">Interview planned</span>
+<button data-open="Dr. Gillian Einstein — Neurology" data-bio="Dr. Gillian Einstein is a Professor of Psychology and neuroscientist at the University of Toronto.
+Her work explores brain health and neuroscience, bringing an interdisciplinary perspective to questions about the brain and human experience.">View perspective ↗</button>
+</div>
+</article>
+
 <article class="card" data-category="science">
 <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=80" alt="Medical laboratory research">
 <div class="cardbody">
-<div class="meta">04 / Diagnostics</div>
+<div class="meta">05 / Diagnostics</div>
 <h3>Medical Laboratory Technologist</h3>
 <p>The precision, technology, and scientific work that support diagnosis and medical decisions.</p>
 <span class="status">Interview coming soon</span>
@@ -315,7 +325,7 @@ He is an author and educator whose work explores human behavior, rapport-buildin
 <article class="card" data-category="care">
 <img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=900&q=80" alt="Respiratory therapist">
 <div class="cardbody">
-<div class="meta">05 / Respiratory care</div>
+<div class="meta">06 / Respiratory care</div>
 <h3>Respiratory Therapist</h3>
 <p>Supporting patients with breathing and cardiopulmonary needs across a range of care settings.</p>
 <span class="status">Interview coming soon</span>
@@ -327,23 +337,12 @@ Their work can involve respiratory treatments, monitoring, and collaboration wit
 <article class="card" data-category="oncology">
 <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80" alt="Oncology and cancer care">
 <div class="cardbody">
-<div class="meta">06 / Cancer care</div>
+<div class="meta">07 / Cancer care</div>
 <h3>Oncologist</h3>
 <p>Exploring cancer treatment, research, multidisciplinary care, and support for patients and families.</p>
 <span class="status">Interview coming soon</span>
 <button data-open="Oncologist" data-bio="Oncologists are physicians who specialize in diagnosing and treating cancer.
 Their work may involve developing treatment plans, coordinating with multidisciplinary teams, keeping up with research, and supporting patients throughout care.">View perspective ↗</button>
-</div>
-</article>
-
-<article class="card" data-category="science">
-<div class="card-placeholder" aria-hidden="true"><span class="number">07</span><span class="label">Sleep medicine · Psychiatry</span></div>
-<div class="cardbody">
-<div class="meta">07 / Sleep medicine & psychiatry</div>
-<h3>Dr. Michael Mak</h3>
-<p>Sleep medicine specialist and staff psychiatrist at the Centre for Addiction and Mental Health (CAMH), and Associate Professor in the University of Toronto’s Department of Psychiatry.</p>
-<span class="status">Interview agreed · Scheduling</span>
-<button data-open="Dr. Michael Mak — Sleep Medicine & Psychiatry" data-bio="Dr. Michael Mak is a sleep medicine specialist and staff psychiatrist at the Centre for Addiction and Mental Health (CAMH), and an Associate Professor in the University of Toronto’s Department of Psychiatry. His academic interests include the management of insomnia, sleep disorders in psychiatric patients, medical education, and simulation as a teaching approach in psychiatry. He has agreed to participate in a Beyond the White Coat interview; scheduling is being arranged.">View perspective ↗</button>
 </div>
 </article>
 
@@ -357,7 +356,7 @@ Their work may involve developing treatment plans, coordinating with multidiscip
 <div class="article-wrap">
 
 <div class="article-topline">
-<span class="kicker">Beyond the White Coat / Interview 02</span>
+<span class="kicker">Beyond the White Coat / Interview 01</span>
 <button class="back-link" data-goto="interviews">← Back to interviews</button>
 </div>
 
@@ -383,7 +382,7 @@ controls
 preload="metadata"
 playsinline
 >
-<source src="./ahmed-interviewaudio%20(1).mp3" type="audio/mpeg">
+<source src="./ahmed-ullah-sayed-interview.mp3" type="audio/mpeg">
 Your browser does not support the audio player.
 </audio>
 
@@ -393,7 +392,7 @@ The interview recording will be ready to play when it has loaded.
 
 <p>
 If the player does not load,
-<a href="./ahmed-interviewaudio%20(1).mp3" target="_blank" rel="noopener">open the full interview recording here.</a>
+<a href="./ahmed-ullah-sayed-interview.mp3" target="_blank" rel="noopener">open the full interview recording here.</a>
 </p>
 </section>
 
@@ -532,6 +531,14 @@ If the player does not load,
 <footer class="footer">
 <span class="brandname">Beyond the White Coat</span>
 <span>People · Stories · Science</span>
+<a class="instagram-link" href="https://www.instagram.com/thewhitecoat.project/" target="_blank" rel="noopener noreferrer" aria-label="Follow Beyond the White Coat on Instagram">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<rect x="3" y="3" width="18" height="18" rx="5"></rect>
+<circle cx="12" cy="12" r="4"></circle>
+<circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"></circle>
+</svg>
+<span>@thewhitecoat.project</span>
+</a>
 <span>© 2026 Beyond the White Coat</span>
 </footer>
 
@@ -637,9 +644,10 @@ audioStatus.textContent='The interview recording is ready to play.';
 });
 
 interviewAudio.addEventListener('error',()=>{
-audioStatus.textContent='The recording could not be loaded. Please check that ahmed-interviewaudio (1).mp3 is uploaded in the same repository folder as index.html.';
+audioStatus.textContent='The recording could not be loaded. Please check that ahmed-ullah-sayed-interview.mp3 is uploaded in the same repository folder as index.html.';
 });
 </script>
 
 </body>
 </html>
+
