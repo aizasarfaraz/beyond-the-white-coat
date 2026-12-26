@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -9,7 +8,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 
 <style>
 :root{
@@ -304,80 +303,63 @@ background:#e8e3d8;padding:25px;margin:30px 0 38px;
 border:1px solid #d6d0c4
 }
 .article-audio h2{font-size:25px;margin:8px 0 12px}
-.article-audio p{font-size:12px;color:var(--muted);line-height:1.7}
-.article-audio audio{display:block;width:100%;min-height:54px;margin-top:10px}
-.article-audio a{color:#806b3f;text-decoration:underline}
-.article-figure{margin:35px 0 42px}
-.article-figure img{
-display:block;width:100%;max-height:520px;
-object-fit:cover;filter:saturate(.78)
+.article-audio p{font-size:12px;color:var(--muted);line-height:1.8}
+.article-audio audio{width:100%;margin-top:12px}
+.article-content{font-size:15px;line-height:2;color:#44463f}
+.article-content h2{font-size:30px;margin-top:45px}
+.article-content p{margin:0 0 22px}
+.article-image{
+width:100%;max-height:480px;object-fit:cover;margin:25px 0 10px
 }
-.article-figure figcaption{
-font-size:11px;line-height:1.7;color:var(--muted);margin-top:10px
+.image-caption{
+font-size:10px;line-height:1.7;color:var(--muted);
+margin:0 0 28px;letter-spacing:.3px
 }
-.article-figure figcaption a{color:#806b3f;text-decoration:underline}
-.article-body{font-size:15px;line-height:1.95;color:#505149}
-.article-body h2{
-font:500 clamp(29px,4vw,39px)/1.15 var(--serif);
-color:var(--ink);margin:55px 0 18px
-}
-.article-body p{margin:0 0 20px}
 .article-end{
-margin-top:55px;padding-top:25px;border-top:1px solid var(--line);
+border-top:1px solid var(--line);margin-top:45px;padding-top:20px;
 font-size:11px;line-height:1.8;color:var(--muted)
 }
 
 @media(max-width:800px){
-.research-grid{grid-template-columns:1fr}
-.phase-list{grid-template-columns:1fr}
-.header{height:66px;padding:0 5vw}
-.brandname{font-size:21px}
-.mobile{display:block}
+.header{height:68px;padding:0 5vw}
 nav{
-display:none;position:absolute;top:66px;left:0;right:0;
-padding:20px 6vw;background:var(--paper);
-border-bottom:1px solid var(--line);
-flex-direction:column;align-items:flex-start;gap:15px
+display:none;position:absolute;top:68px;left:0;right:0;
+background:var(--paper);padding:20px 6vw 25px;
+border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start
 }
 nav.open{display:flex}
-.hero{min-height:500px}
-.section{padding:65px 7vw}
-.quotegrid,.foundergrid{grid-template-columns:1fr;gap:30px}
-.photo{height:220px}
-.founderphoto{height:320px;max-width:360px}
+.mobile{display:block}
+.quotegrid,.foundergrid,.research-grid{grid-template-columns:1fr;gap:35px}
 .cards{grid-template-columns:1fr 1fr}
-.headrow{align-items:flex-start;flex-direction:column}
-.footer{flex-direction:column;text-align:center}
-}
-
-@media(max-width:540px){
-.cards{grid-template-columns:1fr}
-.hero h1{font-size:59px}
-.section{padding:55px 6vw}
-.listing .card img{height:220px}
-.search{width:100%}
-.tools{padding-left:6vw;padding-right:6vw}
-.modalbox{padding:32px 23px}
+.section{padding:65px 7vw}
+.phase-list{grid-template-columns:1fr}
+.footer{flex-wrap:wrap}
 .article-wrap{padding:55px 6vw 75px}
-.article-audio{padding:18px}
-.article-body{font-size:14px}
+}
+@media(max-width:520px){
+.cards{grid-template-columns:1fr}
+.hero{min-height:500px}
+.headrow{align-items:flex-start;flex-direction:column}
+.tools{padding-left:6vw;padding-right:6vw}
+.search{width:100%}
+.modalbox{padding:35px 25px}
 }
 </style>
-</head>
-
-<body>
+</head><body>
 
 <header class="header">
-<a href="#home" class="brand">
-<span class="seal">BWC</span>
-<span class="brandname">beyond the white coat</span>
-</a>
-<button class="mobile" id="menuBtn" aria-label="Open menu">☰</button>
-<nav id="nav">
+<div class="brand">
+<div class="seal">B</div>
+<div class="brandname">Beyond the White Coat</div>
+</div>
+
+<nav>
 <button class="active" data-page="home">Home</button>
 <button data-page="interviews">Interviews</button>
 <button data-page="research">Research</button>
 </nav>
+
+<button class="mobile" id="menuBtn" aria-label="Open navigation">☰</button>
 </header>
 
 <main>
@@ -388,35 +370,42 @@ nav.open{display:flex}
 
 <div class="hero">
 <div class="hero-inner">
-<div class="eyebrow">An independent medical interview journal</div>
+<div class="eyebrow">A student-led healthcare publication</div>
 <h1>Beyond the<br>White Coat</h1>
 <div class="rule"></div>
 <p class="tag">Behind every breakthrough is a human story.</p>
-<p class="sub">Exploring medicine through the voices of healthcare professionals and researchers.</p>
-<a class="outline" href="#interviews" data-goto="interviews">Explore the interviews ↗</a>
+<p class="sub">Exploring the journeys, experiences, and perspectives of healthcare professionals.</p>
+<button class="outline" data-goto="interviews">Explore the interviews</button>
 </div>
 </div>
 
 <section class="section">
 <div class="inner quotegrid">
 <div>
-<div class="kicker">A thought that guides us</div>
-<blockquote class="quote">“The future of medicine begins with curiosity, grows through knowledge, and advances through those who dare to ask questions.”</blockquote>
-<div class="goldline">Connecting with healthcare professionals to explore their journeys, share their knowledge, and highlight the curiosity, research, and innovation driving the future of medicine.</div>
+<div class="kicker">The idea behind the project</div>
+<div class="quote">Medicine is more than what happens in a hospital. It is shaped by the people, experiences, and discoveries behind it.</div>
+<div class="goldline">People · Stories · Science</div>
 </div>
-<img class="photo" src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1000&q=85" alt="Healthcare professional in a clinical environment">
+<img class="photo" src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=85" alt="Healthcare professional working in a clinical environment">
 </div>
 </section>
 
 <section class="section founder">
 <div class="inner foundergrid">
-<img class="founderphoto" src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=900&q=85" alt="A healthcare professional at work">
+<img class="founderphoto" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=85" alt="Portrait representing the founder">
 <div>
-<div class="kicker">About the publication</div>
-<h2>Curiosity is where every journey begins.</h2>
-<p class="copy">Beyond the White Coat is a student-led healthcare publication exploring the people, experiences, and ideas that shape medicine. Through conversations with healthcare professionals and researchers, the platform aims to make different healthcare journeys and perspectives accessible to students.</p>
-<p class="copy">From clinical care and simulation education to neuroscience and scientific research, each conversation offers an opportunity to learn about the work that takes place both within and beyond the clinical environment.</p>
-<a class="scriptlink" href="#interviews" data-goto="interviews">Meet the professionals</a>
+<div class="kicker">A note from the founder</div>
+<h2>Why Beyond the White Coat?</h2>
+<p class="copy">
+Beyond the White Coat began with a simple question: what can we learn from the people behind healthcare? As a student interested in medicine, neuroscience, and research, I wanted to create a space where students could hear directly from physicians, researchers, and other healthcare professionals about their journeys.
+</p>
+<p class="copy">
+Through conversations with professionals, this project aims to make healthcare careers more approachable, highlight the many paths into medicine, and encourage students to remain curious about the science and people shaping healthcare.
+</p>
+<p class="copy">
+I hope this platform can grow into a resource for students exploring healthcare and, eventually, support initiatives that expand access to medical learning opportunities.
+</p>
+<div class="scriptlink">Aiza</div>
 </div>
 </div>
 </section>
@@ -425,51 +414,60 @@ nav.open{display:flex}
 <div class="inner">
 <div class="headrow">
 <div>
-<div class="kicker">Different roles. Shared purpose.</div>
-<h2>Perspectives in healthcare</h2>
+<div class="kicker">Featured conversations</div>
+<h2>Stories worth sharing.</h2>
 </div>
-<a href="#interviews" class="smalllink" data-goto="interviews">View all interviews ↗</a>
+<button class="smalllink" data-goto="interviews">View all interviews</button>
 </div>
 
 <div class="cards">
+
 <article class="card">
-<img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=900&q=80" alt="Neuroscience">
+<img src="https://www.tehn.ca/sites/default/files/styles/inline_image/public/images/2023-09/4.jpg?itok=5NQm2RAy" alt="Simulation Centre at Michael Garron Hospital">
 <div class="cardbody">
-<div class="meta">01 / Brain & nervous system</div>
-<h3>Neurology</h3>
-<p>Exploring neuroscience, brain health, and the research shaping our understanding of the nervous system.</p>
-<button data-open="Dr. Gillian Einstein — Neurology">Explore perspective ↗</button>
+<div class="meta">Interview 01</div>
+<h3>Ahmed Ullah Sayed</h3>
+<p>Registered Nurse and Simulation Educator at Michael Garron Hospital.</p>
+<button data-goto="interviews">Explore interview ↗</button>
 </div>
 </article>
 
 <article class="card">
-<img src="https://www.tehn.ca/sites/default/files/styles/inline_image/public/images/2023-09/4.jpg?itok=5NQm2RAy" alt="Healthcare learners practising in the Rands Family Simulation Centre at Michael Garron Hospital" loading="lazy">
+<div class="card-placeholder">
+<div class="number">02</div>
+<div class="label">Interview feature</div>
+</div>
 <div class="cardbody">
-<div class="meta">02 / Patient care</div>
-<h3>Registered Nursing</h3>
-<p>A closer look at patient care, clinical teamwork, and simulation-based education.</p>
-<button data-open="Ahmed Ullah Sayed — Registered Nurse">Explore perspective ↗</button>
+<div class="meta">Interview 02</div>
+<h3>Dr. Michael Mak</h3>
+<p>Exploring psychiatry, mental health, and the experiences that shape a career in medicine.</p>
+<button data-goto="interviews">Explore interview ↗</button>
 </div>
 </article>
 
 <article class="card">
-<img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=80" alt="Medical laboratory">
+<div class="card-placeholder">
+<div class="number">03</div>
+<div class="label">Coming December 31</div>
+</div>
 <div class="cardbody">
-<div class="meta">03 / Discovery & diagnostics</div>
-<h3>Oncology</h3>
-<p>Exploring cancer care, treatment, research, and the people supporting patients through it.</p>
-<button data-open="Oncologist">Explore perspective ↗</button>
+<div class="meta">Interview 03</div>
+<h3>Dr. Ayan Dey</h3>
+<p>A conversation about psychiatry, sleep medicine, and the relationship between mental and physical health.</p>
+<button data-goto="interviews">Explore interview ↗</button>
 </div>
 </article>
+
 </div>
 </div>
 </section>
 
 <section class="manifesto">
-<div class="kicker">Beyond the title. Beyond the uniform.</div>
-<blockquote>Every healthcare professional has a story worth sharing. Every conversation is an opportunity to learn.</blockquote>
-<a class="outline" href="#interviews" data-goto="interviews">Read the interviews ↗</a>
+<div class="kicker">Beyond the White Coat</div>
+<blockquote>“Behind every breakthrough is a human story.”</blockquote>
+<p class="copy" style="color:#d3d0c7;margin:auto">A platform for curiosity, meaningful conversations, and the next generation of healthcare professionals.</p>
 </section>
+
 </section>
 
 <!-- INTERVIEWS PAGE -->
@@ -477,541 +475,221 @@ nav.open{display:flex}
 <section class="page" id="interviews">
 
 <div class="intro">
-<div class="kicker">The people behind the profession</div>
+<div class="kicker">People · Stories · Science</div>
 <h1>The Interviews</h1>
-<p>Every role in healthcare offers a different perspective. Explore conversations about career journeys, patient care, scientific discovery, and the future of medicine.</p>
+<p>Conversations with healthcare professionals and researchers about their journeys, experiences, and perspectives on medicine.</p>
 </div>
 
 <div class="tools">
 <div class="filters">
-<button class="filter active" data-filter="all">All perspectives</button>
-<button class="filter" data-filter="brain">Neurology</button>
-<button class="filter" data-filter="behavior">Behavioral psychology</button>
-<button class="filter" data-filter="care">Patient care</button>
-<button class="filter" data-filter="science">Medical science</button>
-<button class="filter" data-filter="oncology">Oncology</button>
+<button class="filter active" data-filter="all">All</button>
+<button class="filter" data-filter="nursing">Nursing</button>
+<button class="filter" data-filter="medicine">Medicine</button>
+<button class="filter" data-filter="research">Research</button>
 </div>
-<input class="search" id="search" type="search" placeholder="Search perspectives…" aria-label="Search perspectives">
+<input class="search" id="search" type="search" placeholder="Search interviews..." aria-label="Search interviews">
 </div>
 
 <div class="listing">
 <div class="cards" id="interviewCards">
 
-<!-- INTERVIEW 01: AHMED -->
+<!-- AHMED -->
 
-<article class="card" data-category="care">
-<img src="https://www.tehn.ca/sites/default/files/styles/inline_image/public/images/2023-09/4.jpg?itok=5NQm2RAy" alt="Healthcare learners practising in the Rands Family Simulation Centre at Michael Garron Hospital" loading="lazy">
+<article class="card" data-category="nursing">
+<img src="https://www.tehn.ca/sites/default/files/styles/inline_image/public/images/2023-09/4.jpg?itok=5NQm2RAy" alt="Simulation Centre at Michael Garron Hospital">
 <div class="cardbody">
-<div class="meta">01 / Patient care & education</div>
+<div class="meta">Interview 01 · Nursing</div>
 <h3>Ahmed Ullah Sayed</h3>
-<p>Registered nurse and Manager of the Rands Family Simulation Centre at Michael Garron Hospital, sharing his journey into simulation education.</p>
-<span class="status">Interview published</span>
-<button data-goto="ahmed-feature">Read feature ↗</button>
+<p>Registered Nurse and Simulation Educator at Michael Garron Hospital. A conversation about emergency nursing, simulation education, and supporting the next generation of healthcare professionals.</p>
+<span class="status">Published</span>
+<button data-goto="ahmed-feature">Read the interview ↗</button>
 </div>
 </article>
 
-<!-- INTERVIEW 02: DR. MICHAEL MAK -->
+<!-- MICHAEL MAK -->
 
-<article class="card" data-category="science">
-<img src="./sleep-cover.jpg" alt="Sleep and the importance of healthy sleep" loading="lazy">
+<article class="card" data-category="medicine">
+<div class="card-placeholder">
+<div class="number">02</div>
+<div class="label">Psychiatry & mental health</div>
+</div>
 <div class="cardbody">
-<div class="meta">02 / Sleep medicine & psychiatry</div>
+<div class="meta">Interview 02 · Medicine</div>
 <h3>Dr. Michael Mak</h3>
-<p>Exploring the science of sleep, its relationship with mental health, and the research shaping the future of sleep medicine.</p>
-<span class="status">Interview published</span>
-<button data-goto="michael-mak-feature">Read feature ↗</button>
+<p>A conversation exploring psychiatry, mental health, professional experiences, and the different paths that can lead to a career in medicine.</p>
+<span class="status">Interview completed</span>
+<button data-goto="michael-mak-feature">Explore interview ↗</button>
 </div>
 </article>
 
-<!-- INTERVIEW 03: DR. JOHN SCHAFER -->
+<!-- AYAN DEY -->
 
-<article class="card" data-category="behavior">
-<img src="https://images.unsplash.com/photo-1551847677-dc82d764e1eb?auto=format&fit=crop&w=900&q=80" alt="Behavioral psychology and human behavior">
+<article class="card" data-category="medicine">
+<div class="card-placeholder">
+<div class="number">03</div>
+<div class="label">Psychiatry & sleep medicine</div>
+</div>
 <div class="cardbody">
-<div class="meta">03 / Behavioral psychology</div>
-<h3>Dr. John R. Schafer</h3>
-<p>Psychologist and retired FBI Special Agent known for his work on human behavior and interpersonal communication.</p>
-<span class="status">Interview planned</span>
-<button data-open="Dr. John R. Schafer — Behavioral Psychology" data-bio="Dr. John R. Schafer is a psychologist and retired FBI Special Agent who served as a behavioral analyst. He is an author and educator whose work explores human behavior, rapport-building, persuasion, and communication.">View perspective ↗</button>
-</div>
-</article>
-
-<!-- INTERVIEW 04: DR. GILLIAN EINSTEIN -->
-
-<article class="card" data-category="brain">
-<img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=900&q=80" alt="Brain and neuroscience">
-<div class="cardbody">
-<div class="meta">04 / Neurology</div>
-<h3>Dr. Gillian Einstein</h3>
-<p>Professor of Psychology and neuroscientist at the University of Toronto, exploring questions related to brain health and neuroscience.</p>
-<span class="status">Interview planned</span>
-<button data-open="Dr. Gillian Einstein — Neurology" data-bio="Dr. Gillian Einstein is a Professor of Psychology and neuroscientist at the University of Toronto. Her work explores brain health and neuroscience, bringing an interdisciplinary perspective to questions about the brain and human experience.">View perspective ↗</button>
-</div>
-</article>
-
-<!-- INTERVIEW 05 -->
-
-<article class="card" data-category="science">
-<img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=80" alt="Medical laboratory research">
-<div class="cardbody">
-<div class="meta">05 / Diagnostics</div>
-<h3>Medical Laboratory Technologist</h3>
-<p>The precision, technology, and scientific work that support diagnosis and medical decisions.</p>
-<span class="status">Interview coming soon</span>
-<button data-open="Medical Laboratory Technologist" data-bio="Medical Laboratory Technologists play an essential role in healthcare by analyzing patient samples and producing laboratory results that help clinicians investigate, diagnose, and monitor health conditions.">View perspective ↗</button>
-</div>
-</article>
-
-<!-- INTERVIEW 06 -->
-
-<article class="card" data-category="care">
-<img src="https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=900&q=80" alt="Respiratory therapist">
-<div class="cardbody">
-<div class="meta">06 / Respiratory care</div>
-<h3>Respiratory Therapist</h3>
-<p>Supporting patients with breathing and cardiopulmonary needs across a range of care settings.</p>
-<span class="status">Interview coming soon</span>
-<button data-open="Respiratory Therapist" data-bio="Respiratory Therapists are healthcare professionals who assess and support patients with breathing and cardiopulmonary conditions. Their work can involve respiratory treatments, monitoring, and collaboration with interprofessional care teams.">View perspective ↗</button>
-</div>
-</article>
-
-<!-- INTERVIEW 07 -->
-
-<article class="card" data-category="oncology">
-<img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80" alt="Oncology and cancer care">
-<div class="cardbody">
-<div class="meta">07 / Cancer care</div>
-<h3>Oncologist</h3>
-<p>Exploring cancer treatment, research, multidisciplinary care, and support for patients and families.</p>
-<span class="status">Interview coming soon</span>
-<button data-open="Oncologist" data-bio="Oncologists are physicians who specialize in diagnosing and treating cancer. Their work may involve developing treatment plans, coordinating with multidisciplinary teams, keeping up with research, and supporting patients throughout care.">View perspective ↗</button>
+<div class="meta">Interview 03 · Medicine</div>
+<h3>Dr. Ayan Dey</h3>
+<p>An upcoming conversation exploring psychiatry, sleep medicine, and the connections between sleep, mental health, and overall well-being.</p>
+<span class="status">Releasing December 31, 2026</span>
+<button data-open="Dr. Ayan Dey" data-bio="Our conversation with Dr. Ayan Dey is scheduled for release on December 31, 2026. The upcoming interview will explore his work in psychiatry and sleep medicine, his professional journey, and his perspectives on mental health and sleep. Please check back on the release date for the full conversation.">Coming December 31 ↗</button>
 </div>
 </article>
 
 </div>
 
-<div class="empty" id="empty">No perspectives match your search. Try another term.</div>
+<div class="empty" id="empty">No interviews found. Try another search.</div>
 </div>
-
-<div class="bottomnote">New conversations will be added as interviews are completed.</div>
 </section>
 
-<!-- AHMED ARTICLE: ORIGINAL PAGE -->
+<!-- AHMED FEATURE -->
 
 <section class="page article-page" id="ahmed-feature">
 <div class="article-wrap">
 
 <div class="article-topline">
-<span class="kicker">Beyond the White Coat / Interview 01</span>
-<button class="back-link" data-goto="interviews">← Back to interviews</button>
+<div class="kicker">Beyond the White Coat / Interview 01</div>
+<button class="back-link" data-goto="interviews">← All interviews</button>
 </div>
 
-<div class="kicker">Patient care · Simulation education</div>
-<h1 class="article-title">From the Bedside to the Simulation Lab: A Registered Nurse's Journey into Healthcare Education</h1>
-<p class="article-deck">Exploring how clinical experience, mentorship, and simulation-based learning are shaping the next generation of healthcare professionals.</p>
-<div class="article-byline">By Aiza Sarfaraz</div>
+<div class="kicker">Nursing · Simulation education</div>
+<h1 class="article-title">From Registered Nurse to Simulation Educator</h1>
+<div class="article-deck">Ahmed Ullah Sayed reflects on emergency nursing, simulation-based learning, and helping healthcare professionals build confidence through practice.</div>
+<div class="article-byline">By Aiza</div>
 
-<figure class="article-figure">
-<img src="./ahmed-ullah-sayed.png" alt="Ahmed Ullah Sayed, registered nurse and Manager of the Rands Family Simulation Centre" loading="eager">
-<figcaption>Ahmed Ullah Sayed shares his journey from clinical nursing into healthcare education and the growing role of simulation in preparing future healthcare professionals. <a href="https://www.tehn.ca/about-us/newsroom/iammgh-meet-ahmed-ullah-sayed" target="_blank" rel="noopener">Read his Michael Garron Hospital profile.</a></figcaption>
-</figure>
+<img class="article-image" src="https://www.tehn.ca/sites/default/files/styles/inline_image/public/images/2023-09/4.jpg?itok=5NQm2RAy" alt="Simulation Centre at Michael Garron Hospital">
+<div class="image-caption">The Simulation Centre at Michael Garron Hospital, where healthcare professionals practise clinical skills in a learning environment.</div>
 
-<section class="article-audio" aria-label="Interview recording">
+<div class="article-audio">
 <div class="kicker">Listen to the conversation</div>
 <h2>Full interview recording</h2>
 <p>Listen to the conversation with Ahmed Ullah Sayed about his nursing journey, simulation education, and advice for students interested in healthcare.</p>
-
-<audio id="ahmedInterviewAudio" controls preload="metadata" playsinline>
-<source src="./ahmed-interviewaudio%20(1).mp3" type="audio/mpeg">
-Your browser does not support the audio player.
+<audio id="ahmedInterviewAudio" controls preload="metadata">
+<source src="ahmed-interviewaudio (1).mp3" type="audio/mpeg">
+Your browser does not support audio playback.
 </audio>
+<p id="audioStatus">If the recording does not load, check that the MP3 file is uploaded beside index.html in your GitHub repository.</p>
+</div>
 
-<p id="audioStatus" aria-live="polite">The interview recording will be ready to play when it has loaded.</p>
+<div class="article-content">
 
-<p>If the player does not load, <a href="./ahmed-interviewaudio%20(1).mp3" target="_blank" rel="noopener">open the full interview recording here.</a></p>
-</section>
+<p>
+When I spoke with Ahmed Ullah Sayed, a Registered Nurse and Simulation Educator at Michael Garron Hospital, I was interested in learning how his experiences in nursing led him to simulation education. Our conversation explored the importance of hands-on learning, the challenges healthcare professionals face, and how simulation can help prepare students and staff for real clinical environments.
+</p>
 
-<div class="article-body">
+<h2>Finding a path in healthcare</h2>
 
-<p>When we think about healthcare, we often picture doctors, nurses, and other professionals providing direct care to patients. However, behind every healthcare professional is years of education, clinical experience, and preparation. Some of that preparation happens in an environment that patients may never see: the simulation lab.</p>
+<p>
+Ahmed described how his experience in nursing helped shape his understanding of patient care and the importance of teamwork. Working in healthcare requires more than clinical knowledge. It also involves communication, adaptability, and the ability to make thoughtful decisions in changing situations.
+</p>
 
-<p>As a co-op student in the Simulation Centre at Michael Garron Hospital, I've had the opportunity to experience a different side of healthcare. My time there has made me increasingly interested in how simulation-based education prepares healthcare professionals for real clinical environments.</p>
+<p>
+His transition into simulation education allowed him to bring those experiences into a learning environment, where healthcare professionals can practise skills, work through scenarios, and develop confidence.
+</p>
 
-<p>To explore this further, I spoke with Ahmed Ullah Sayed, a registered nurse whose career has grown into healthcare education and simulation. Our conversation offered a closer look at his professional journey, what inspires him to teach, and how simulation may shape the future of healthcare training.</p>
+<h2>The role of simulation in healthcare</h2>
 
-<h2>A Career Built Around Helping Others</h2>
-<p>When I asked what initially inspired him to pursue nursing, he explained that his decision came from witnessing the importance of supporting people during difficult periods in their lives.</p>
-<p>Through experiences within his own family, he recognized how much the right care and support could help someone regain independence and confidence after becoming ill. For him, nursing was an opportunity to make a meaningful difference in people's lives, not only during treatment but also throughout their recovery.</p>
-<p>He explained that nursing offers opportunities across many different healthcare environments. Registered nurses can work in acute care hospitals, emergency departments, intensive care units, outpatient settings, long-term care, and public health.</p>
-<p>One aspect of nursing that stood out to me was how much the profession allows individuals to grow and explore different career directions. As he explained, gaining clinical experience can open doors to other opportunities, including mentorship and education.</p>
+<p>
+One of the most interesting parts of our conversation was learning how simulation can recreate clinical situations in a controlled environment. Through realistic scenarios and simulation equipment, learners can practise responding to different situations while receiving guidance and feedback.
+</p>
 
-<h2>From Patient Care to Teaching Future Healthcare Professionals</h2>
-<p>One of the most interesting parts of our conversation was learning about his transition from working as a registered nurse to becoming a simulation educator.</p>
-<p>He explained that mentorship is already an important part of clinical nursing. Experienced healthcare professionals regularly support students and newly graduated nurses during their clinical placements, helping them apply what they have learned in school.</p>
-<p>However, he described education as an opportunity to extend that impact even further. When a healthcare professional teaches another individual, that person may go on to care for hundreds or even thousands of patients throughout their career.</p>
-<p>This perspective made me think differently about the role of healthcare educators. Their impact is not limited to the individuals they teach. The knowledge and skills they help develop can eventually influence the quality of care received by many patients.</p>
+<p>
+Simulation provides an opportunity to learn from mistakes, strengthen communication, and develop teamwork before applying those skills in clinical settings. It also allows educators to assess how learners approach challenges and identify areas where additional practice may be helpful.
+</p>
 
-<h2>Learning Through Simulation: More Than Just Practice</h2>
-<p>So, what exactly makes simulation-based education valuable? He described simulation as training in a realistic environment, emphasizing the importance of learning by doing.</p>
-<p>Rather than only learning concepts through textbooks or classroom instruction, students can practise skills and respond to realistic clinical situations in a controlled learning environment.</p>
-<p>However, he explained that developing an effective simulation scenario involves much more than simply creating a realistic situation. One of the biggest challenges is planning and setting clear learning objectives.</p>
-<p>He explained that simulation scenarios should have a manageable number of objectives. For example, trying to achieve ten learning objectives in a ten-minute simulation is unrealistic. Instead, focusing on two or three clear objectives can make the experience more effective.</p>
-<p>He also emphasized that simulation needs to be appropriate for the learner's experience level. A beginner may benefit from a simpler scenario, while a more advanced learner may be ready for a more complex clinical situation.</p>
-<p>This helped me recognize that effective simulation is not necessarily about making scenarios as complicated as possible. It is about designing experiences that support meaningful learning.</p>
+<h2>Technology and the future of simulation</h2>
 
-<figure class="article-figure">
-<img src="https://www.tehn.ca/sites/default/files/styles/inline_image/public/images/2023-09/4.jpg?itok=5NQm2RAy" alt="Healthcare professionals practising with a patient simulator in the Rands Family Simulation Centre at Michael Garron Hospital" loading="lazy">
-<figcaption>Inside the Rands Family Simulation Centre at Michael Garron Hospital, where healthcare learners can practise clinical skills and develop their confidence in a realistic training environment. Photo: <a href="https://www.tehn.ca/about-us/newsroom/future-immersive-learning-mgh-celebrates-grand-opening-rands-family-simulation" target="_blank" rel="noopener">Michael Garron Hospital</a>.</figcaption>
-</figure>
+<p>
+We also discussed how simulation technology continues to evolve. High-fidelity mannequins and virtual simulation tools can create increasingly realistic learning experiences. These technologies allow learners to practise a range of skills and build familiarity with clinical situations.
+</p>
 
-<h2>The Future of Simulation: Technology and Artificial Intelligence</h2>
-<p>As healthcare continues to evolve, technology is also changing the way healthcare professionals learn.</p>
-<p>When I asked how he sees simulation education developing over the next several years, he highlighted several possibilities. He discussed the growing capabilities of high-fidelity mannequins, which can speak and respond to treatments during simulated clinical scenarios.</p>
-<p>He also described the potential for artificial intelligence to be incorporated into simulation mannequins, particularly to help healthcare professionals develop their communication skills through realistic conversations.</p>
-<p>Another area he discussed was virtual simulation. This could provide additional learning opportunities when in-person simulation is not possible, allowing more healthcare professionals to access training.</p>
-<p>What I found particularly interesting was that these developments are not simply about making simulation more technologically advanced. They also create new opportunities to improve how healthcare professionals communicate, practise, and prepare for patient care.</p>
+<p>
+As healthcare education continues to develop, simulation can help bridge the gap between classroom learning and practical experience. It gives learners the opportunity to apply what they know, reflect on their decisions, and improve through repeated practice.
+</p>
 
-<h2>Measuring the Impact of Simulation</h2>
-<p>One of the most thought-provoking parts of our conversation came when I asked what he hopes the next generation of healthcare professionals will accomplish in simulation education. His answer focused on something that can sometimes be overlooked: measurement.</p>
-<p>He explained that as simulation education continues to grow, it is important to evaluate what learners are actually gaining from these experiences. Are healthcare professionals becoming more competent? Are their clinical skills improving? More importantly, are these improvements leading to better patient outcomes?</p>
-<p>He emphasized the importance of measuring whether simulation can contribute to improved patient care, including reducing complications and improving outcomes.</p>
-<p>This stood out to me because it highlights an important distinction between simply providing more training and understanding whether that training is actually making a difference. Simulation has enormous potential, but measuring its effectiveness is essential to understanding its long-term value.</p>
+<h2>Advice for students interested in healthcare</h2>
 
-<h2>Advice for Students Considering Healthcare</h2>
-<p>Toward the end of our conversation, I asked what advice he would give students who are considering nursing, medicine, or another healthcare-related career.</p>
-<p>His recommendation was simple: gain exposure to the healthcare environment before making a decision. He encouraged students to volunteer in hospitals, explore different departments, and speak with professionals working in various healthcare careers.</p>
-<p>He also mentioned opportunities such as Take Our Kids to Work Day and healthcare professions programs, which allow students to observe different professionals and gain a better understanding of what their daily responsibilities involve.</p>
-<p>His advice reminded me that choosing a healthcare career should involve more than simply being interested in science or medicine. It also requires understanding the realities of working with people, supporting patients, and contributing to a healthcare team.</p>
+<p>
+A key takeaway from the conversation was the importance of curiosity and remaining open to different opportunities within healthcare. There are many ways to contribute to patient care, education, and research, and a person's career path may develop in unexpected ways.
+</p>
 
-<h2>Looking Beyond the White Coat</h2>
-<p>Speaking with a healthcare professional whose career has evolved from direct patient care into education gave me a new perspective on the many roles that contribute to healthcare.</p>
-<p>Before this conversation, I understood simulation primarily through my own experience as a co-op student. However, hearing about the planning, teaching, and evaluation involved in simulation education helped me appreciate the work that takes place behind the scenes.</p>
-<p>What stood out to me most was the idea that healthcare education has an impact far beyond the classroom or simulation lab. By preparing one healthcare professional to provide better care, educators can indirectly influence the experiences of countless patients.</p>
-<p>Healthcare is not limited to the individuals we see providing treatment. It also includes the people who teach, mentor, research, and prepare the next generation.</p>
-<p><em>And sometimes, understanding healthcare means looking beyond the white coat.</em></p>
+<p>
+Speaking with Ahmed gave me a better understanding of the work that goes into preparing healthcare professionals and the role simulation educators play in supporting safe, effective patient care.
+</p>
 
 </div>
 
-<div class="article-end">This interview is shared with the participant's permission. The views and experiences described are the interviewee's own. No patient-identifying information is included.</div>
+<div class="article-end">
+This interview is shared with Ahmed Ullah Sayed's permission. The views and experiences described are the interviewee's own. This article is intended for educational purposes and does not replace professional medical advice.
+</div>
 
 <div style="margin-top:30px">
 <button class="back-link" data-goto="interviews">← Return to all interviews</button>
 </div>
 
 </div>
-</section>
-
-<!-- INTERVIEW 02: DR. MICHAEL MAK -->
+</section><!-- DR. MICHAEL MAK FEATURE -->
 
 <section class="page article-page" id="michael-mak-feature">
 <div class="article-wrap">
 
 <div class="article-topline">
-<span class="kicker">Beyond the White Coat / Interview 02</span>
-<button class="back-link" data-goto="interviews">← Back to interviews</button>
+<div class="kicker">Beyond the White Coat / Interview 02</div>
+<button class="back-link" data-goto="interviews">← All interviews</button>
 </div>
 
-<div class="kicker">Sleep medicine · Psychiatry · Research</div>
+<div class="kicker">Psychiatry · Mental health</div>
+<h1 class="article-title">Understanding Mental Health Through Psychiatry</h1>
+<div class="article-deck">Dr. Michael Mak shares his experiences in psychiatry, his professional journey, and his perspectives on mental healthcare.</div>
+<div class="article-byline">By Aiza</div>
 
-<h1 class="article-title">Understanding the Science of Sleep: Exploring the Connection Between Mental Health and Medicine</h1>
-
-<p class="article-deck">
-We spend approximately one-third of our lives sleeping, yet sleep is often one of the most overlooked aspects of our health. Dr. Michael Mak explores the science of sleep, its relationship with mental well-being, and the future of sleep medicine.
-</p>
-
-<div class="article-byline">By Aiza Sarfaraz</div>
-
-<!-- DR. MAK PORTRAIT ONLY -->
-
-<figure class="article-figure">
-<img src="./michael-mak.jpg"
-alt="Dr. Michael Mak, psychiatrist and sleep medicine specialist"
-style="max-width:320px;max-height:380px;object-fit:cover">
-<figcaption>
-Dr. Michael Mak, staff psychiatrist at CAMH and Associate Professor in the University of Toronto's Department of Psychiatry.
-</figcaption>
-</figure>
-
-<!-- AUDIO PLAYER -->
-
-<section class="article-audio" aria-label="Interview recording">
+<div class="article-audio">
 <div class="kicker">Listen to the conversation</div>
 <h2>Full interview recording</h2>
-<p>
-Listen to our conversation with Dr. Michael Mak about sleep medicine, psychiatry, mental health, research, and advice for aspiring healthcare professionals.
-</p>
-
-<audio id="makInterviewAudio" controls preload="metadata" playsinline>
-<source src="./michael-mak-interview.mp3" type="audio/mpeg">
-Your browser does not support the audio player.
+<p>Listen to the conversation with Dr. Michael Mak about his professional journey and experiences in psychiatry.</p>
+<audio id="makInterviewAudio" controls preload="metadata">
+<source src="michael-mak-interview.mp3" type="audio/mpeg">
+Your browser does not support audio playback.
 </audio>
+<p id="makAudioStatus">If the recording does not load, check that the MP3 file is uploaded beside index.html in your GitHub repository.</p>
+</div>
 
-<p id="makAudioStatus" aria-live="polite">
-The interview recording will be ready to play when it has loaded.
+<div class="article-content">
+
+<p>
+Speaking with Dr. Michael Mak gave me the opportunity to learn more about psychiatry and the experiences that shape a career in mental healthcare. Our conversation explored his professional journey, the importance of understanding people beyond their diagnoses, and the role of communication in supporting patients.
+</p>
+
+<h2>Exploring a career in psychiatry</h2>
+
+<p>
+One of the important themes of our conversation was the variety of experiences that can shape a physician's path. Psychiatry brings together medical knowledge, psychology, communication, and an understanding of the many factors that influence a person's well-being.
 </p>
 
 <p>
-If the player does not load,
-<a href="./michael-mak-interview.mp3" target="_blank" rel="noopener">
-open the full interview recording here.
-</a>
+Learning about Dr. Mak's experiences helped me appreciate how a career in medicine can develop through curiosity, continued learning, and exposure to different areas of healthcare.
 </p>
-</section>
 
-<!-- ARTICLE BODY -->
-
-<div class="article-body">
-
-<h2>An Unexpected Path into Sleep Medicine</h2>
+<h2>Understanding mental health</h2>
 
 <p>
-A career in medicine does not always begin with a clear destination. For Dr. Michael Mak, his interest in medicine initially developed from a fascination with science and the opportunity to make a visible difference in people's lives.
+Our discussion also highlighted that mental health is an important part of overall health. Understanding a patient's experiences requires listening carefully and considering the wider circumstances that may affect their well-being.
 </p>
 
 <p>
-Growing up with two parents who were teachers, he was introduced to science at an early age. Medicine offered a way to combine this interest with something meaningful: understanding diseases, diagnosing patients, and providing treatments that could improve their health.
+Psychiatry involves more than identifying symptoms. It requires building an understanding of each individual and considering how different aspects of their life may influence their mental health.
+</p>
+
+<h2>Looking ahead</h2>
+
+<p>
+Conversations like this remind me that healthcare is constantly evolving. Research, clinical experience, and communication all contribute to improving how patients are understood and supported.
 </p>
 
 <p>
-However, it was not until medical school that he discovered the specialty that would eventually shape his career.
-</p>
-
-<p>
-During an observership between his second and third years of medical school, Dr. Mak encountered a physician who practiced both psychiatry and sleep medicine. This experience introduced him to a field he had not previously considered.
-</p>
-
-<p>
-What fascinated him was the idea that something as universal as sleep could have such a significant influence on overall health.
-</p>
-
-<p>
-Sleep medicine was also a relatively young scientific discipline, leaving considerable room for discovery. For Dr. Mak, the combination of scientific curiosity, clinical practice, and unanswered questions made it an especially interesting field to pursue.
-</p>
-
-<p>
-His experience demonstrates how a single opportunity can introduce students to career paths they may never have previously considered.
-</p>
-
-<h2>Sleep Is More Than Rest</h2>
-
-<p>
-When discussing sleep medicine, Dr. Mak emphasized that the specialty extends far beyond helping people establish better sleeping habits.
-</p>
-
-<p>
-Sleep physicians work with patients experiencing a variety of conditions, including insomnia, narcolepsy, sleep apnea, restless legs syndrome, and parasomnias.
-</p>
-
-<p>
-One of the most common conditions is insomnia, which involves difficulty falling asleep or remaining asleep and can interfere with daily functioning.
-</p>
-
-<p>
-Other conditions, such as narcolepsy, can cause significant daytime sleepiness, while obstructive sleep apnea involves repeated interruptions in breathing during sleep.
-</p>
-
-<p>
-These conditions illustrate how sleep disorders can affect more than someone's energy levels. They can also have consequences for physical health, cognitive functioning, and mental well-being.
-</p>
-
-<p>
-Dr. Mak challenged the misconception that sleep deprivation is something people can simply push through.
-</p>
-
-<p>
-He explained that sleep is fundamental to physical and mental health, growth, and learning. Even occasional disruptions to sleep can negatively affect how someone functions.
-</p>
-
-<p>
-Rather than viewing sleep as lost productive time, he encouraged people to recognize its importance in maintaining overall health.
-</p>
-
-<h2>The Connection Between Sleep and Mental Health</h2>
-
-<p>
-One of the central themes of our conversation was the relationship between sleep and mental health.
-</p>
-
-<p>
-Dr. Mak described this relationship as bidirectional: poor sleep can contribute to mental health difficulties, while mental health conditions can also disrupt sleep.
-</p>
-
-<p>
-Research has demonstrated connections between sleep disturbances and conditions such as depression and anxiety.
-</p>
-
-<p>
-An especially interesting point he discussed was how treating sleep difficulties can sometimes improve mental health outcomes.
-</p>
-
-<p>
-For example, individuals experiencing both insomnia and depression may experience improvements in their mood when receiving treatment specifically targeting their insomnia.
-</p>
-
-<p>
-He also highlighted the importance of addressing sleep difficulties even after someone has recovered from depression, as persistent insomnia may increase the likelihood of experiencing depression again.
-</p>
-
-<p>
-These findings demonstrate why sleep should be considered an important part of mental healthcare rather than an unrelated concern.
-</p>
-
-<h2>Why Students Should Pay More Attention to Sleep</h2>
-
-<p>
-For students, sleep is often sacrificed in favour of studying, completing assignments, or preparing for examinations.
-</p>
-
-<p>
-However, Dr. Mak explained why this approach can be counterproductive.
-</p>
-
-<p>
-One sleep-related condition particularly relevant to adolescents and young adults is delayed sleep-wake phase disorder. Individuals experiencing this condition naturally tend to fall asleep and wake up later than conventional schedules allow.
-</p>
-
-<p>
-Dr. Mak explained that adolescents naturally experience a shift toward later sleep patterns, which can make early school schedules challenging.
-</p>
-
-<p>
-Beyond sleep schedules, he emphasized the importance of sleep in memory consolidation and learning.
-</p>
-
-<p>
-When students stay awake throughout the night studying, they may be compromising their ability to retain and recall the information they have learned.
-</p>
-
-<p>
-His recommendation was simple: organize study time effectively while allowing sufficient time for sleep, particularly before examinations.
-</p>
-
-<p>
-Sleep is not separate from academic achievement. It is an important part of the learning process itself.
-</p>
-
-<h2>The Influence of Technology on Sleep</h2>
-
-<p>
-As technology becomes increasingly integrated into everyday life, its potential influence on sleep is an important area of research.
-</p>
-
-<p>
-During our conversation, I discussed my independent research project exploring the relationship between students' screen-time habits and sleep.
-</p>
-
-<p>
-Dr. Mak explained that light emitted from electronic devices, including phones and laptops, can interfere with the body's natural sleep-wake cycle.
-</p>
-
-<p>
-In particular, blue-wavelength light can activate specialized receptors in the eyes called melanopsin receptors. These receptors help regulate the body's response to light and influence the timing of melatonin secretion.
-</p>
-
-<p>
-Exposure to artificial light before bedtime can delay the body's natural preparation for sleep, making it more difficult for some individuals to fall asleep.
-</p>
-
-<p>
-Dr. Mak suggested minimizing screen exposure approximately two to three hours before bedtime where possible.
-</p>
-
-<p>
-However, he also emphasized that individuals respond differently to these influences. Some people may be more sensitive to sleep disruptions, particularly if they already experience insomnia or other sleep-related conditions.
-</p>
-
-<p>
-This is an important consideration when studying screen time and sleep because everyday habits do not affect everyone in exactly the same way.
-</p>
-
-<h2>Research and the Future of Sleep Medicine</h2>
-
-<p>
-Beyond his clinical practice, Dr. Mak is interested in research exploring how sleep disorders influence mental health and how new treatments can improve patient outcomes.
-</p>
-
-<p>
-One area he discussed was the investigation of weighted blankets as a possible intervention for individuals experiencing mental health conditions and sleep difficulties.
-</p>
-
-<p>
-The proposed research would explore whether weighted blankets could improve sleep and potentially contribute to improvements in mood.
-</p>
-
-<p>
-He also emphasized that promising findings need to be replicated through further research before treatments can be widely recommended.
-</p>
-
-<p>
-Another emerging area involves REM sleep behaviour disorder, a condition in which individuals physically act out their dreams.
-</p>
-
-<p>
-Dr. Mak explained that this condition can sometimes appear years before the development of certain neurodegenerative diseases, including Parkinson's disease.
-</p>
-
-<p>
-Researchers are investigating whether identifying this condition earlier could eventually help delay or prevent the development of these diseases.
-</p>
-
-<p>
-He also discussed developments involving orexin, a neurochemical involved in regulating wakefulness. Treatments targeting this system offer new possibilities for managing insomnia and excessive daytime sleepiness.
-</p>
-
-<p>
-These developments demonstrate how research into sleep can contribute to advances across multiple areas of medicine.
-</p>
-
-<h2>Advice for Aspiring Healthcare Professionals</h2>
-
-<p>
-For students interested in pursuing medicine, psychiatry, or neuroscience, Dr. Mak encouraged gaining exposure to different areas of healthcare.
-</p>
-
-<p>
-He recommended exploring opportunities to observe physicians from different specialties, particularly those involved in sleep medicine.
-</p>
-
-<p>
-Because sleep medicine brings together professionals from backgrounds such as psychiatry, neurology, and respirology, experiencing these different perspectives can help students discover which aspects of the field interest them most.
-</p>
-
-<p>
-Reflecting on his own journey, Dr. Mak mentioned that he wished he had discovered his interest in sleep medicine earlier. Doing so might have allowed him to pursue research opportunities sooner in his career.
-</p>
-
-<p>
-When asked what he hopes the next generation of healthcare professionals will accomplish, he expressed optimism about the possibilities of modern medicine.
-</p>
-
-<p>
-He encouraged students to remain enthusiastic, identify problems they are passionate about solving, and not be afraid to pursue ambitious goals.
-</p>
-
-<p>
-As he explained, students should find a problem they want to solve and not be afraid to shoot for the moon.
-</p>
-
-<h2>Beyond the Conversation</h2>
-
-<p>
-Speaking with Dr. Michael Mak offered a closer look at a specialty that influences nearly every aspect of human health but is often overlooked.
-</p>
-
-<p>
-His journey demonstrates that career paths in medicine are not always straightforward. Sometimes, discovering a particular interest requires being open to experiences and opportunities outside of what was originally planned.
-</p>
-
-<p>
-More importantly, our conversation highlighted that sleep is not simply a daily routine. It is closely connected to mental health, physical well-being, memory, and learning.
-</p>
-
-<p>
-As research continues to advance, sleep medicine presents opportunities to better understand the brain, develop new treatments, and potentially prevent diseases that have long challenged healthcare professionals.
-</p>
-
-<p>
-For students and aspiring healthcare professionals, the conversation serves as a reminder to remain curious, ask questions, and recognize that some of the most important discoveries in medicine may still lie ahead.
+I appreciated the opportunity to hear Dr. Mak's perspective and gain a better understanding of psychiatry as a field. His experiences offered another example of the many paths that can lead to a career in medicine.
 </p>
 
 </div>
@@ -1270,5 +948,3 @@ makAudioStatus.textContent='The recording could not be loaded. Please check that
 
 </body>
 </html>
-
-
